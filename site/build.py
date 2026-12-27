@@ -96,10 +96,24 @@ def publications(pubs):
 
 
 def talks(src):
-    body = markdown(src)
-    return '<section id="talks"><h2>Invited Talks and Presentations</h2>%s</section>' % body.replace(
-        "</section>", ""
-    )
+    """Talks grouped by '### YEAR' headings, numbered continuously (newest first)."""
+    groups, cur = [], None
+    for line in src.splitlines():
+        s = line.strip()
+        if s.startswith("### "):
+            cur = (s[4:], [])
+            groups.append(cur)
+        elif s.startswith("- ") and cur:
+            cur[1].append(inline(s[2:]))
+    n = sum(len(items) for _, items in groups)
+    parts = ['<section id="talks"><h2>Invited Talks and Presentations</h2>']
+    for year, items in groups:
+        parts.append('<h3 class="year">%s</h3><ol reversed start="%d">' % (year, n))
+        parts.extend("<li>%s</li>" % it for it in items)
+        parts.append("</ol>")
+        n -= len(items)
+    parts.append("</section>")
+    return "\n".join(parts)
 
 
 def main():
