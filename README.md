@@ -86,10 +86,11 @@ AI-driven materials design, foundation models and agentic AI ([AtomGPT.org](http
 - CV: https://knc6.github.io/knc6/
 - Google Scholar: https://scholar.google.com/citations?user=klhV2BIAAAAJ&hl=en
 - ORCID: https://orcid.org/0000-0001-9737-8074
-- LinkedIn: https://www.linkedin.com/in/kamal-choudhary-21102818/
+- LinkedIn: https://www.linkedin.com/in/dr-kamal-choudhary-21102818/
 - X/Twitter: https://twitter.com/dr_k_choudhary
 - YouTube (Materials Science): https://www.youtube.com/@dr_k_choudhary
 - YouTube (Books2YouTube): https://www.youtube.com/@books2youtube
+- Spotify: https://open.spotify.com/show/0BnqIOqf2D2cjlAsrqmTQs
 - SlideShare: https://www.slideshare.net/KAMALCHOUDHARY4
 - Figshare: https://figshare.com/authors/Kamal_Choudhary/4445539
 
