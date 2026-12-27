@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamal Choudhary, Ph.D. | Curriculum Vitae</title>
+<meta name="description" content="Kamal Choudhary, Assistant Professor at Johns Hopkins University: AI-driven materials design, AtomGPT.org, JARVIS, quantum computing.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Kamal Choudhary, Ph.D.</h1>
+  <p class="sub">Assistant Professor, Johns Hopkins University<br>
+  Materials Science &amp; Engineering · Electrical &amp; Computer Engineering · Data Science and AI Institute · Ralph O'Connor Sustainable Energy Institute</p>
+  <p class="links">
+    <a href="mailto:kchoudh2@jhu.edu">kchoudh2@jhu.edu</a> ·
+    <a href="https://choudhary.wse.jhu.edu">choudhary.wse.jhu.edu</a> ·
+    <a href="https://scholar.google.com/citations?user=klhV2BIAAAAJ&amp;hl=en">Google Scholar</a> ·
+    <a href="https://orcid.org/0000-0001-9737-8074">ORCID</a> ·
+    <a href="https://github.com/knc6">GitHub</a> ·
+    <a href="https://github.com/atomgptlab">AtomGPT Lab</a> ·
+    <a href="https://www.linkedin.com/in/kamal-choudhary-21102818/">LinkedIn</a> ·
+    <a href="https://twitter.com/dr_k_choudhary">X</a> ·
+    <a href="https://www.youtube.com/@dr_k_choudhary">YouTube</a>
+  </p>
+  <nav>{{NAV}}</nav>
+</header>
+<main>
+{{BODY}}
+</main>
+<footer>Generated from <a href="https://github.com/knc6/knc6">github.com/knc6/knc6</a> with GitHub Actions.</footer>
+<script>
+const q = document.getElementById('q');
+if (q) q.addEventListener('input', () => {
+  const t = q.value.toLowerCase();
+  document.querySelectorAll('li.pub').forEach(li => {
+    li.style.display = li.textContent.toLowerCase().includes(t) ? '' : 'none';
+  });
+  document.querySelectorAll('#publications ol').forEach(ol => {
+    const any = [...ol.children].some(li => li.style.display !== 'none');
+    ol.style.display = any ? '' : 'none';
+    ol.previousElementSibling.style.display = any ? '' : 'none';
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,2543 @@
+[
+ {
+  "year": 2026,
+  "authors": [
+   "<u>J Lee</u>†",
+   "<u>J Ely</u>‡",
+   "<u>K Zhang</u>‡",
+   "<u>A Ajith</u>‡",
+   "<u>CR Campbell</u>†",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "AGAPI-Agents: An Open-Access Agentic AI Platform for Accelerated Materials Design on AtomGPT.org",
+  "venue": "<i>J. Phys. Chem. Lett.</i> <b>17</b> (26), 7221-7231 (2026).",
+  "doi": "https://doi.org/10.1021/acs.jpclett.6c00837",
+  "arxiv": "https://arxiv.org/abs/2512.11935"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "<u>CR Campbell</u>†",
+   "AH Romero",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "AtomBench: a benchmarking framework for generative crystal reconstruction models in conventional superconductors",
+  "venue": "<i>Digital Discovery</i> <b>5</b> (9), 3916-3933 (2026).",
+  "doi": "https://doi.org/10.1039/d5dd00468c",
+  "arxiv": "https://arxiv.org/abs/2510.16165"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "<u>CR Campbell</u>†",
+   "<u>J Ely</u>‡",
+   "<u>J Lee</u>†",
+   "FM Abel",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Hybrid DiffractGPT-Rietveld Refinement Framework for Automated X-ray Diffraction Analysis",
+  "venue": "Submitted to <i>Scientific Reports</i> (2026).",
+  "arxiv": "https://arxiv.org/abs/2607.08890"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "<u>A Waje</u>†",
+   "E Morrissey",
+   "AH Romero",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "G2PBench: A Lineage-Aware Benchmark for Bacterial Genotype-to-Phenotype Prediction with Agentic Integration",
+  "venue": "Submitted to <i>Communications Biology</i> (2026)."
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "<u>J Lee</u>†",
+   "<u>CR Campbell</u>†",
+   "<u>A Ajith</u>‡",
+   "SV Kalinin",
+   "C Wolverton",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "ALIGNN 2.0: A Unified Line-Graph Neural Network Framework for Materials Screening, Force Fields, Inverse Design, Spectroscopy, and Microscopy",
+  "venue": "Submitted to <i>Nature Machine Intelligence</i> (2026).",
+  "arxiv": "https://arxiv.org/abs/2609.19487"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "H Neralla",
+   "<u>J Lee</u>†",
+   "AH Romero",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Hallucination Detector: A hybrid LLM and Semantic Scholar tool calling for detecting hallucination in scientific literature on AtomGPT.org",
+  "venue": "<i>Integrating Materials and Manufacturing Innovation</i> (2026).",
+  "arxiv": "https://arxiv.org/abs/2607.09774"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "<u>A Ajith</u>‡",
+   "<u>J Lee</u>†",
+   "<u>CR Campbell</u>†",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "SlaKoNet-VQD: A universal Slater-Koster tight-binding Hamiltonian for variational quantum band-structure calculations on near-term hardware",
+  "venue": "Submitted to <i>Scientific Reports</i> (2026).",
+  "arxiv": "https://arxiv.org/abs/2607.09761"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "<u>J Lee</u>†",
+   "<u>CR Campbell</u>†",
+   "<u>K Zhang</u>‡",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "BatteryMat: a hierarchical machine-learning and DFT framework for average-voltage screening of lithium-ion cathode materials",
+  "venue": "Submitted to <i>npj Computational Materials</i> (2026).",
+  "arxiv": "https://arxiv.org/abs/2607.06645"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "FM Abel",
+   "<u>J Lee</u>†",
+   "<u>CR Campbell</u>†",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "RamanGPT maps bidirectionally between crystal structures and Raman spectra of inorganic materials",
+  "venue": "<i>Scientific Reports</i> (2026).",
+  "doi": "https://doi.org/10.1038/s41598-026-79781-8",
+  "arxiv": "https://arxiv.org/abs/2606.03764"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "Y Mahmood",
+   "D Wines",
+   "V Dovale-Farelo",
+   "<b>K. Choudhary</b>",
+   "LM Hale"
+  ],
+  "title": "Strain-Induced Interfacial Bond Evolution and Facet-Dependent Strain Response of Electronic Properties in Oxidized Silicon Nanowires",
+  "venue": "<i>J. Phys. Chem. C</i> <b>130</b> (43), 14965 (2026).",
+  "doi": "https://doi.org/10.1021/acs.jpcc.6c01336",
+  "arxiv": "https://arxiv.org/abs/2610.28967"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "B Lyu",
+   "J Bonini",
+   "M Zhang",
+   "A Sadeghi",
+   "A Jaberi",
+   "J Hattrick-Simpers",
+   "<b>K. Choudhary</b>",
+   "D Wines",
+   "K Li"
+  ],
+  "title": "When code does not run: reproducibility challenges in materials machine learning benchmarks",
+  "venue": "<i>AI Agent</i> <b>2</b> (3) (2026).",
+  "doi": "https://doi.org/10.20517/aiagent.2026.31"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "JD Kunz",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Mesh Graph Neural Network Framework for Accelerating Finite Element Simulation for Arbitrary Geometries",
+  "venue": "Submitted to <i>npj Computational Materials</i> (2026).",
+  "arxiv": "https://arxiv.org/abs/2606.08287"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "B Slautin",
+   "K Barakati",
+   "U Pratiush",
+   "CD Lowe",
+   "CC Bodinger",
+   "BM Cossairt",
+   "M Ahmadi",
+   "A Houston",
+   "T Bazhirov",
+   "<u>J Lee</u>†",
+   "<b>K. Choudhary</b>",
+   "G Duscher",
+   "S Kalinin"
+  ],
+  "title": "Accelerated materials discovery through random-library exploration by automated scanning transmission electron microscopy",
+  "venue": "<i>Digital Discovery</i> <b>5</b> (10), 4366-4380 (2026).",
+  "doi": "https://doi.org/10.1039/d6dd00186f"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "SV Kalinin",
+   "AC Houston",
+   "G Duscher",
+   "<b>K. Choudhary</b>",
+   "U Pratiush",
+   "T Bazhirov",
+   "K Barakati",
+   "B Slautin",
+   "Y Liu"
+  ],
+  "title": "From Data to Agency on Automated Microscopes",
+  "venue": "<i>Microscopy and Microanalysis</i> <b>32</b> (Supplement_1), ozag053.976 (2026).",
+  "doi": "https://doi.org/10.1093/mam/ozag053.976"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "H Xin",
+   "JR Kitchin",
+   "N López",
+   "NM Schweitzer",
+   "M Abolhasani",
+   "N Artrith",
+   "L Árnadóttir",
+   "<b>K. Choudhary</b>",
+   "R Ding",
+   "AI Frenkel",
+   "JA Gauthier",
+   "BR Goldsmith",
+   "AB Farimani",
+   "LC Grabow",
+   "GTK Kalhara Gunasooriya",
+   "G Hu",
+   "TR Josephson",
+   "HJ Kulik",
+   "R Kumar",
+   "T Laino",
+   "H Li",
+   "XY Li",
+   "WL Li",
+   "S Linic",
+   "C Liu",
+   "C Liu",
+   "F Liu",
+   "M Liu",
+   "P Ma",
+   "AJ Medford",
+   "S Mukhopadhyay",
+   "P Ou",
+   "C Paolucci",
+   "J Peng",
+   "C Phillips",
+   "MD Porosoff",
+   "L Qi",
+   "S Sun",
+   "T Szilvási",
+   "J Voss",
+   "X Wang",
+   "KT Winther",
+   "Q Wu",
+   "D Zhang",
+   "Z Zhang"
+  ],
+  "title": "Transparent reporting for agentic catalysis enabled by artificial intelligence: Community guidelines and a publication checklist",
+  "venue": "<i>Chem Catalysis</i> (2026).",
+  "doi": "https://doi.org/10.1016/j.checat.2026.101755",
+  "chemrxiv": "https://doi.org/10.26434/chemrxiv.15001239/v1"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "V Dovale-Farelo",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Effect of Exchange-Correlation Functionals on Schottky Barriers at Si/Metal Interfaces",
+  "venue": "<i>J. Phys. Chem. C</i> <b>130</b> (24) (2026).",
+  "doi": "https://doi.org/10.1021/acs.jpcc.6c01668",
+  "arxiv": "https://arxiv.org/abs/2603.06725"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "Y Li",
+   "D Wines",
+   "<b>K. Choudhary</b>",
+   "V Gupta",
+   "MNT Kilic",
+   "S Chakrabarty",
+   "W Liao",
+   "A Choudhary",
+   "A Agrawal"
+  ],
+  "title": "Determinism analysis in Hybrid-LLM-GNN modeling for materials property prediction",
+  "venue": "<i>Machine Learning: Science and Technology</i> <b>7</b> (3), 035031 (2026).",
+  "doi": "https://doi.org/10.1088/2632-2153/ae696b"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "JA Warren",
+   "F Tavazza",
+   "A McDannald",
+   "AG Kusne",
+   "H Joress",
+   "DP Hoogerheide",
+   "BL DeCost",
+   "<b>K. Choudhary</b>",
+   "DJ Audus"
+  ],
+  "title": "Overcoming Roadblocks for Implementing AI/ML Methods for Materials Advancement",
+  "venue": "<i>Annual Review of Materials Research</i> <b>56</b> (2026).",
+  "doi": "https://doi.org/10.1146/annurev-matsci-072924-102951"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "V Biryukov",
+   "<b>K. Choudhary</b>",
+   "T Bazhirov"
+  ],
+  "title": "AI-ready design of realistic 2D materials and interfaces with Mat3ra-2D",
+  "venue": "<i>Scientific Reports</i> (2026).",
+  "doi": "https://doi.org/10.1038/s41598-026-72825-z",
+  "arxiv": "https://arxiv.org/abs/2603.27886"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "V Gupta",
+   "<b>K. Choudhary</b>",
+   "Y Li",
+   "MNT Kilic",
+   "D Wines",
+   "W Liao",
+   "A Choudhary",
+   "A Agrawal"
+  ],
+  "title": "Dynamic embedding representation for graph neural networks to enhance materials property prediction with limited datasets",
+  "venue": "<i>Materials Research Express</i> <b>13</b> (6), 066502 (2026).",
+  "doi": "https://doi.org/10.1088/2053-1591/ae5148"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "V Dovale-Farelo",
+   "P Tavadze",
+   "MAL Marques",
+   "S Das",
+   "<b>K. Choudhary</b>",
+   "A Bautista-Hernández",
+   "AH Romero"
+  ],
+  "title": "System-conditioned reparameterization of the SCAN functional for accurate bandgaps: from analytical constraints to machine learning",
+  "venue": "<i>npj Computational Materials</i> <b>12</b> (1), 162 (2026).",
+  "doi": "https://doi.org/10.1038/s41524-026-02009-w"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "V Biryukov",
+   "<b>K. Choudhary</b>",
+   "T Bazhirov"
+  ],
+  "title": "M-code: Materials categorization via ontology, dimensionality and evolution",
+  "venue": "<i>Computational Materials Science</i> <b>273</b>, 114901 (2026).",
+  "doi": "https://doi.org/10.1016/j.commatsci.2026.114901",
+  "arxiv": "https://arxiv.org/abs/2602.14384"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "IJ Park",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "CHIPS-TB: Evaluating Tight-Binding Models For Metals, Semiconductors, and Insulators",
+  "venue": "<i>J. Phys. Chem. C</i> <b>130</b> (7), 2814-2824 (2026).",
+  "doi": "https://doi.org/10.1021/acs.jpcc.5c08042",
+  "arxiv": "https://arxiv.org/abs/2511.20740"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "MNT Kilic",
+   "D Wines",
+   "<b>K. Choudhary</b>",
+   "V Gupta",
+   "Y Li",
+   "S Chakrabarty",
+   "W Liao",
+   "A Choudhary",
+   "A Agrawal"
+  ],
+  "title": "Evaluating large language models for inverse semiconductor design",
+  "venue": "<i>Digital Discovery</i> <b>5</b> (2), 780-792 (2026).",
+  "doi": "https://doi.org/10.1039/d5dd00544b"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "S Chakrabarty",
+   "<b>K. Choudhary</b>",
+   "D Wines",
+   "Y Li",
+   "V Gupta",
+   "MNT Kilic",
+   "A Choudhary",
+   "A Agrawal"
+  ],
+  "title": "Predicting Lattice Parameters from Atomic-Scale Images of Two Dimensional Materials Using Deep Learning",
+  "venue": "<i>J. Phys. Chem. C</i> <b>130</b> (1), 526-537 (2026).",
+  "doi": "https://doi.org/10.1021/acs.jpcc.5c04792"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "FM Abel",
+   "P Burke",
+   "D Wines",
+   "B Donovan",
+   "ME Jamer",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Machine Learning for Predicting Magnetization from X-ray Diffraction of Iron Oxide Nanoparticles Using Simple Physics-Based Data Generation",
+  "venue": "<i>J. Phys. Chem. C</i> <b>130</b> (46), 16173 (2026).",
+  "doi": "https://doi.org/10.1021/acs.jpcc.6c00839",
+  "arxiv": "https://arxiv.org/abs/2512.13909"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "C Ginter",
+   "<b>K. Choudhary</b>",
+   "S Mandal"
+  ],
+  "title": "Accelerated prediction of dielectric functions in solar cell materials with graph neural networks",
+  "venue": "<i>Scientific Reports</i> (2026).",
+  "doi": "https://doi.org/10.1038/s41598-026-82190-6",
+  "arxiv": "https://arxiv.org/abs/2510.08738"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Domain Tools Make the Agent: Design Principles for Scientific Tool Ecosystems from the AtomGPT.org Super App Store",
+  "venue": "Submitted (2026).",
+  "chemrxiv": "https://doi.org/10.26434/chemrxiv.15014357/v1"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "H Xin",
+   "FG Baddour",
+   "EJ Biddinger",
+   "JSA Carneiro",
+   "F Che",
+   "<b>K. Choudhary</b>",
+   "S Choudhury",
+   "P Christopher",
+   "M Delferro",
+   "R Díaz",
+   "R Ding",
+   "AI Frenkel",
+   "R Fushimi",
+   "JA Gauthier",
+   "BR Goldsmith",
+   "R Gounder",
+   "LC Grabow",
+   "GTKK Gunasooriya",
+   "T He",
+   "G Hu",
+   "AM Karim",
+   "JR Kitchin",
+   "HJ Kulik",
+   "S Kwon",
+   "<u>J Lee</u>†",
+   "W Li",
+   "S Linic",
+   "C Liu",
+   "C Liu",
+   "F Liu",
+   "AJ Medford",
+   "T Mou",
+   "S Mukhopadhyay",
+   "MV Olarte",
+   "JA Paulson",
+   "J Peng",
+   "C Phillips",
+   "MD Porosoff",
+   "L Qi",
+   "RM Rioux",
+   "JA Schaidle",
+   "M Schreier",
+   "Y Shao",
+   "WJ Shaw",
+   "KJ Stowers",
+   "J Su",
+   "T Szilvási",
+   "J Voss",
+   "KT Winther",
+   "Q Wu",
+   "VM Zavala",
+   "Z Zhang",
+   "H Zhu"
+  ],
+  "title": "SCALE Catalysis: A Community Framework for Evolving Knowledge",
+  "venue": "arXiv:2612.21094 (2026).",
+  "arxiv": "https://arxiv.org/abs/2612.21094"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "<u>J Lee</u>†",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Scaling a Universal Graph Neural Network Force Field to Billions of Atoms on Desk-Side GPUs",
+  "venue": "arXiv:2611.20585 (2026).",
+  "arxiv": "https://arxiv.org/abs/2611.20585"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "V Biryukov",
+   "SV Barabash",
+   "PK Das",
+   "J Deslippe",
+   "M Del Ben",
+   "FH da Jornada",
+   "Y Shi",
+   "J Voss",
+   "Z Li",
+   "<b>K. Choudhary</b>",
+   "R Pachter",
+   "SG Louie",
+   "ML Cohen",
+   "T Bazhirov"
+  ],
+  "title": "Quantum 3xplorer: AI-Native Engine for Next-Generation Quantum Materials Modeling",
+  "venue": "arXiv:2610.42108 (2026).",
+  "arxiv": "https://arxiv.org/abs/2610.42108"
+ },
+ {
+  "year": 2026,
+  "authors": [
+   "S Chakrabarty",
+   "<b>K. Choudhary</b>",
+   "D Wines",
+   "Y Li",
+   "V Gupta",
+   "MNT Kilic",
+   "A Choudhary",
+   "A Agrawal"
+  ],
+  "title": "Can Vision-Language Models Predict Atomic Structures of 2D Materials?",
+  "venue": "<i>25th International Conference on Machine Learning and Applications (ICMLA)</i> (2026).",
+  "doi": "https://doi.org/10.1109/icmla69890.2026.00028"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "SlaKoNet: A Unified Slater-Koster Tight-Binding Framework Using Neural Network Infrastructure for the Periodic Table",
+  "venue": "<i>J. Phys. Chem. Lett.</i> <b>16</b> (43), 11109-11119 (2025).",
+  "doi": "https://doi.org/10.1021/acs.jpclett.5c02456",
+  "chemrxiv": "https://doi.org/10.26434/chemrxiv-2025-4vjr9"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "The JARVIS infrastructure is all you need for materials design",
+  "venue": "<i>Computational Materials Science</i> <b>259</b>, 114063 (2025).",
+  "doi": "https://doi.org/10.1016/j.commatsci.2025.114063",
+  "arxiv": "https://arxiv.org/abs/2503.04133"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "ChatGPT Material Explorer: Design and Implementation of a Custom GPT Assistant for Materials Science Applications",
+  "venue": "<i>Integrating Materials and Manufacturing Innovation</i> <b>14</b> (3), 276-283 (2025).",
+  "doi": "https://doi.org/10.1007/s40192-025-00410-9"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "MicroscopyGPT: Generating Atomic-Structure Captions from Microscopy Images of 2D Materials with Vision-Language Transformers",
+  "venue": "<i>J. Phys. Chem. Lett.</i> <b>16</b> (27), 7028 (2025).",
+  "doi": "https://doi.org/10.1021/acs.jpclett.5c01257",
+  "chemrxiv": "https://doi.org/10.26434/chemrxiv-2025-gblz7"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "DiffractGPT: Atomic Structure Determination from X-ray Diffraction Patterns Using a Generative Pretrained Transformer",
+  "venue": "<i>J. Phys. Chem. Lett.</i> <b>16</b> (8), 2110-2119 (2025).",
+  "doi": "https://doi.org/10.1021/acs.jpclett.4c03137",
+  "chemrxiv": "https://doi.org/10.26434/chemrxiv-2024-ztp85-v2"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "X Jiang",
+   "H Sun",
+   "<b>K. Choudhary</b>",
+   "H Zhuang",
+   "Q Nian"
+  ],
+  "title": "Interpretable ensemble learning for materials property prediction with classical interatomic potentials",
+  "venue": "<i>npj Computational Materials</i> <b>11</b> (1), 319 (2025).",
+  "doi": "https://doi.org/10.1038/s41524-024-01468-3",
+  "arxiv": "https://arxiv.org/abs/2308.10818"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "A McDannald",
+   "DW Siderius",
+   "B DeCost",
+   "<b>K. Choudhary</b>",
+   "DL Ortiz-Montalvo"
+  ],
+  "title": "Intrinsic direct air capture",
+  "venue": "<i>Chemical Science</i> <b>16</b> (39), 18352-18363 (2025).",
+  "doi": "https://doi.org/10.1039/d5sc06099k",
+  "arxiv": "https://arxiv.org/abs/2501.04825"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "SH Wang",
+   "H Xin",
+   "LEK Achenie",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Examining generalizability of AI models for catalysis",
+  "venue": "<i>Journal of Catalysis</i> <b>450</b>, 116171 (2025).",
+  "doi": "https://doi.org/10.1016/j.jcat.2025.116171",
+  "chemrxiv": "https://doi.org/10.26434/chemrxiv-2024-hj733"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "N Pollard",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "BenchQC: A benchmarking toolkit for quantum computation",
+  "venue": "<i>Journal of Computational Chemistry</i> <b>46</b> (21), e70202 (2025).",
+  "doi": "https://doi.org/10.1002/jcc.70202",
+  "arxiv": "https://arxiv.org/abs/2502.09595"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "L Lang",
+   "E Hernandez",
+   "<b>K. Choudhary</b>",
+   "AH Romero"
+  ],
+  "title": "ParquetDB: A Lightweight Python Parquet-Based Database",
+  "venue": "Submitted (2025).",
+  "doi": "https://doi.org/10.21105/joss.07932",
+  "arxiv": "https://arxiv.org/abs/2502.05311"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "D Wines",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "CHIPS-FF: Evaluating universal machine learning force fields for material properties",
+  "venue": "<i>ACS Materials Letters</i> <b>7</b> (6), 2105-2114 (2025).",
+  "doi": "https://doi.org/10.1021/acsmaterialslett.5c00093",
+  "arxiv": "https://arxiv.org/abs/2412.10516"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "C Malica",
+   "KS Novoselov",
+   "AS Barnard",
+   "SV Kalinin",
+   "SR Spurgeon",
+   "K Reuter",
+   "M Alducin",
+   "VL Deringer",
+   "G Csányi",
+   "N Marzari",
+   "S Huang",
+   "G Cuniberti",
+   "Q Deng",
+   "P Ordejón",
+   "I Cole",
+   "<b>K. Choudhary</b>",
+   "K Hippalgaonkar",
+   "R Zhu",
+   "OA von Lilienfeld",
+   "M Hibat-Allah",
+   "J Carrasquilla",
+   "G Cisotto",
+   "A Zancanaro",
+   "W Wenzel",
+   "AC Ferrari",
+   "A Ustyuzhanin",
+   "S Roche"
+  ],
+  "title": "Artificial intelligence for advanced functional materials: exploring current and future directions",
+  "venue": "<i>J. Phys.: Materials</i> <b>8</b> (2), 021001 (2025).",
+  "doi": "https://doi.org/10.1088/2515-7639/adc29d"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "D Wines",
+   "A Ibrahim",
+   "N Gudibandla",
+   "T Adel",
+   "FM Abel",
+   "S Jois",
+   "K Saritas",
+   "JT Krogel",
+   "L Yin",
+   "T Berlijn",
+   "AT Hanbicki",
+   "GM Stephen",
+   "AL Friedman",
+   "S Krylyuk",
+   "AV Davydov",
+   "B Donovan",
+   "ME Jamer",
+   "AR Hight Walker",
+   "<b>K. Choudhary</b>",
+   "F Tavazza",
+   "C Ataca"
+  ],
+  "title": "Quantum Monte Carlo and Density Functional Theory Study of Strain and Magnetism in 2D 1T-VSe<sub>2</sub> with Charge Density Wave States",
+  "venue": "<i>ACS Nano</i> <b>19</b> (10), 9925-9935 (2025).",
+  "doi": "https://doi.org/10.1021/acsnano.4c15914"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "P Ray",
+   "<b>K. Choudhary</b>",
+   "SR Kalidindi"
+  ],
+  "title": "Lean CNNs for mapping electron charge density fields to material properties",
+  "venue": "<i>Integrating Materials and Manufacturing Innovation</i> <b>14</b> (1), 1-13 (2025).",
+  "doi": "https://doi.org/10.1007/s40192-024-00389-9",
+  "arxiv": "https://arxiv.org/abs/2505.09826"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "R Jacobs",
+   "D Morgan",
+   "S Attarian",
+   "J Meng",
+   "C Shen",
+   "Z Wu",
+   "CY Xie",
+   "JH Yang",
+   "N Artrith",
+   "B Blaiszik",
+   "G Ceder",
+   "<b>K. Choudhary</b>",
+   "G Csanyi",
+   "ED Cubuk",
+   "B Deng",
+   "R Drautz",
+   "X Fu",
+   "J Godwin",
+   "V Honavar",
+   "O Isayev",
+   "A Johansson",
+   "S Martiniani",
+   "SP Ong",
+   "I Poltavsky",
+   "KJ Schmidt",
+   "S Takamoto",
+   "AP Thompson",
+   "J Westermayr",
+   "BM Wood",
+   "B Kozinsky"
+  ],
+  "title": "A practical guide to machine learning interatomic potentials-Status and future",
+  "venue": "<i>Current Opinion in Solid State and Materials Science</i> <b>35</b>, 101214 (2025).",
+  "doi": "https://doi.org/10.1016/j.cossms.2025.101214",
+  "arxiv": "https://arxiv.org/abs/2503.09814"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "Y Li",
+   "V Gupta",
+   "MNT Kilic",
+   "<b>K. Choudhary</b>",
+   "D Wines",
+   "W Liao",
+   "A Choudhary",
+   "A Agrawal"
+  ],
+  "title": "Hybrid-LLM-GNN: integrating large language models and graph neural networks for enhanced materials property prediction",
+  "venue": "<i>Digital Discovery</i> <b>4</b> (2), 376-383 (2025).",
+  "doi": "https://doi.org/10.1039/d4dd00199k"
+ },
+ {
+  "year": 2025,
+  "authors": [
+   "K Li",
+   "AN Rubungo",
+   "X Lei",
+   "D Persaud",
+   "<b>K. Choudhary</b>",
+   "B DeCost",
+   "AB Dieng",
+   "J Hattrick-Simpers"
+  ],
+  "title": "Probing out-of-distribution generalization in machine learning for materials",
+  "venue": "<i>Communications Materials</i> <b>6</b> (1), 9 (2025).",
+  "doi": "https://doi.org/10.1038/s43246-024-00731-w",
+  "arxiv": "https://arxiv.org/abs/2406.06489"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "AtomGPT: Atomistic Generative Pretrained Transformer for Forward and Inverse Materials Design",
+  "venue": "<i>J. Phys. Chem. Lett.</i> <b>15</b> (27), 6909-6917 (2024).",
+  "doi": "https://doi.org/10.1021/acs.jpclett.4c01126"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "KF Garrity"
+  ],
+  "title": "InterMat: accelerating band offset prediction in semiconductor interfaces with DFT and deep learning",
+  "venue": "<i>Digital Discovery</i> <b>3</b> (7), 1365-1377 (2024).",
+  "doi": "https://doi.org/10.1039/d4dd00031e",
+  "arxiv": "https://arxiv.org/abs/2401.02021"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "D Wines",
+   "K Li",
+   "KF Garrity",
+   "V Gupta",
+   "AH Romero",
+   "JT Krogel",
+   "K Saritas",
+   "A Fuhr",
+   "P Ganesh",
+   "PRC Kent",
+   "K Yan",
+   "Y Lin",
+   "S Ji",
+   "B Blaiszik",
+   "P Reiser",
+   "P Friederich",
+   "A Agrawal",
+   "P Tiwary",
+   "E Beyerle",
+   "P Minch",
+   "TD Rhone",
+   "I Takeuchi",
+   "RB Wexler",
+   "A Mannodi-Kanakkithodi",
+   "E Ertekin",
+   "A Mishra",
+   "N Mathew",
+   "M Wood",
+   "AD Rohskopf",
+   "J Hattrick-Simpers",
+   "SH Wang",
+   "LEK Achenie",
+   "H Xin",
+   "M Williams",
+   "AJ Biacchi",
+   "F Tavazza"
+  ],
+  "title": "JARVIS-Leaderboard: a large scale benchmark of materials design methods",
+  "venue": "<i>npj Computational Materials</i> <b>10</b> (1), 93 (2024).",
+  "doi": "https://doi.org/10.1038/s41524-024-01259-w",
+  "arxiv": "https://arxiv.org/abs/2306.11688"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "P Minch",
+   "R Bhattarai",
+   "<b>K. Choudhary</b>",
+   "TD Rhone"
+  ],
+  "title": "Predicting magnetic properties of van der Waals magnets using graph neural networks",
+  "venue": "<i>Physical Review Materials</i> <b>8</b> (11), 114002 (2024).",
+  "doi": "https://doi.org/10.1103/physrevmaterials.8.114002"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "Y Huang",
+   "SH Wang",
+   "LEK Achenie",
+   "<b>K. Choudhary</b>",
+   "H Xin"
+  ],
+  "title": "Origin of unique electronic structures of single-atom alloys unraveled by interpretable deep learning",
+  "venue": "<i>J. Chem. Phys.</i> <b>161</b> (16) (2024).",
+  "doi": "https://doi.org/10.1063/5.0232141"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "KT Butler",
+   "<b>K. Choudhary</b>",
+   "G Csanyi",
+   "AM Ganose",
+   "SV Kalinin",
+   "D Morgan"
+  ],
+  "title": "Setting standards for data driven materials science",
+  "venue": "<i>npj Computational Materials</i> <b>10</b> (1), 231 (2024).",
+  "doi": "https://doi.org/10.1038/s41524-024-01411-6"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "ML Evans",
+   "J Bergsma",
+   "A Merkys",
+   "CW Andersen",
+   "OB Andersson",
+   "D Beltrán",
+   "E Blokhin",
+   "TM Boland",
+   "R Castañeda Balderas",
+   "<b>K. Choudhary</b>",
+   "A Díaz Díaz",
+   "R Domínguez García",
+   "H Eckert",
+   "K Eimre",
+   "ME Fuentes Montero",
+   "AM Krajewski",
+   "JJ Mortensen",
+   "JM Nápoles Duarte",
+   "J Pietryga",
+   "J Qi",
+   "FJ Trejo Carrillo",
+   "A Vaitkus",
+   "J Yu",
+   "A Zettel",
+   "PB de Castro",
+   "J Carlsson",
+   "TFT Cerqueira",
+   "S Divilov",
+   "H Hajiyani",
+   "F Hanke",
+   "K Jose",
+   "C Oses",
+   "J Riebesell",
+   "J Schmidt",
+   "D Winston",
+   "C Xie",
+   "X Yang",
+   "S Bonella",
+   "S Botti",
+   "S Curtarolo",
+   "C Draxl",
+   "LE Fuentes Cobas",
+   "A Hospital",
+   "ZK Liu",
+   "MAL Marques",
+   "N Marzari",
+   "AJ Morris",
+   "SP Ong",
+   "M Orozco",
+   "KA Persson",
+   "KS Thygesen",
+   "C Wolverton",
+   "M Scheidgen",
+   "C Toher",
+   "GJ Conduit",
+   "G Pizzi",
+   "S Gražulis",
+   "GM Rignanese",
+   "R Armiento"
+  ],
+  "title": "Developments and applications of the OPTIMADE API for materials discovery, design, and data exchange",
+  "venue": "<i>Digital Discovery</i> <b>3</b> (8), 1509-1533 (2024).",
+  "doi": "https://doi.org/10.1039/d4dd00039k",
+  "arxiv": "https://arxiv.org/abs/2402.00572"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "K Li",
+   "B DeCost",
+   "<b>K. Choudhary</b>",
+   "J Hattrick-Simpers"
+  ],
+  "title": "A reproducibility study of atomistic line graph neural networks for materials property prediction",
+  "venue": "<i>Digital Discovery</i> <b>3</b> (6), 1123-1129 (2024).",
+  "doi": "https://doi.org/10.1039/d4dd00064a"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "D Wines",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Data-driven design of high pressure hydride superconductors using DFT and deep learning",
+  "venue": "<i>Materials Futures</i> <b>3</b> (2), 025602 (2024).",
+  "doi": "https://doi.org/10.1088/2752-5724/ad4a94",
+  "arxiv": "https://arxiv.org/abs/2312.12694"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "K Li",
+   "<b>K. Choudhary</b>",
+   "B DeCost",
+   "M Greenwood",
+   "J Hattrick-Simpers"
+  ],
+  "title": "Efficient first principles based modeling via machine learning: from simple representations to high entropy materials",
+  "venue": "<i>J. Mater. Chem. A</i> <b>12</b> (21), 12412-12422 (2024).",
+  "doi": "https://doi.org/10.1039/d4ta00982g",
+  "arxiv": "https://arxiv.org/abs/2403.15579"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "MH Rahman",
+   "P Gollapalli",
+   "P Manganaris",
+   "SK Yadav",
+   "G Pilania",
+   "B DeCost",
+   "<b>K. Choudhary</b>",
+   "A Mannodi-Kanakkithodi"
+  ],
+  "title": "Accelerating defect predictions in semiconductors using graph neural networks",
+  "venue": "<i>APL Machine Learning</i> <b>2</b> (1) (2024).",
+  "doi": "https://doi.org/10.1063/5.0176333",
+  "arxiv": "https://arxiv.org/abs/2309.06423"
+ },
+ {
+  "year": 2024,
+  "authors": [
+   "V Gupta",
+   "<b>K. Choudhary</b>",
+   "B DeCost",
+   "F Tavazza",
+   "C Campbell",
+   "W Liao",
+   "A Choudhary",
+   "A Agrawal"
+  ],
+  "title": "Structure-aware graph neural network based deep transfer learning framework for enhanced predictive analytics on diverse materials datasets",
+  "venue": "<i>npj Computational Materials</i> <b>10</b> (1), 1 (2024).",
+  "doi": "https://doi.org/10.1038/s41524-023-01185-3"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "B DeCost",
+   "L Major",
+   "K Butler",
+   "J Thiyagalingam",
+   "F Tavazza"
+  ],
+  "title": "Unified graph neural network force-field for the periodic table: solid state applications",
+  "venue": "<i>Digital Discovery</i> <b>2</b> (2), 346-355 (2023).",
+  "doi": "https://doi.org/10.1039/d2dd00096b"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "R Gurunathan",
+   "B DeCost",
+   "A Biacchi"
+  ],
+  "title": "AtomVision: A machine vision library for atomistic images",
+  "venue": "<i>J. Chem. Inf. Model.</i> <b>63</b> (6), 1708-1722 (2023).",
+  "doi": "https://doi.org/10.1021/acs.jcim.2c01533",
+  "arxiv": "https://arxiv.org/abs/2212.02586"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "ML Kelley"
+  ],
+  "title": "ChemNLP: a natural language-processing-based library for materials chemistry text data",
+  "venue": "<i>J. Phys. Chem. C</i> <b>127</b> (35), 17545-17555 (2023).",
+  "doi": "https://doi.org/10.1021/acs.jpcc.3c03106",
+  "arxiv": "https://arxiv.org/abs/2209.08203"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "BG Sumpter"
+  ],
+  "title": "Can a deep-learning model make fast predictions of vacancy formation in diverse materials?",
+  "venue": "<i>AIP Advances</i> <b>13</b> (9) (2023).",
+  "doi": "https://doi.org/10.1063/5.0135382"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "KF Garrity",
+   "ST Hartman",
+   "G Pilania",
+   "F Tavazza"
+  ],
+  "title": "Efficient computational design of two-dimensional van der Waals heterostructures: Band alignment, lattice mismatch, and machine learning",
+  "venue": "<i>Physical Review Materials</i> <b>7</b> (1), 014009 (2023).",
+  "doi": "https://doi.org/10.1103/physrevmaterials.7.014009"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "D Wines",
+   "R Gurunathan",
+   "KF Garrity",
+   "B DeCost",
+   "AJ Biacchi",
+   "F Tavazza",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Recent progress in the JARVIS infrastructure for next-generation data-driven materials design",
+  "venue": "<i>Applied Physics Reviews</i> <b>10</b> (4) (2023).",
+  "doi": "https://doi.org/10.1063/5.0159299",
+  "arxiv": "https://arxiv.org/abs/2305.11842"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "J Ojih",
+   "C Shen",
+   "A Rodriguez",
+   "H Zhang",
+   "<b>K. Choudhary</b>",
+   "M Hu"
+  ],
+  "title": "High-throughput computational discovery of 3218 ultralow thermal conductivity and dynamically stable materials by dual machine learning models",
+  "venue": "<i>J. Mater. Chem. A</i> <b>11</b> (44), 24169-24183 (2023).",
+  "doi": "https://doi.org/10.1039/d3ta04874h"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "K Li",
+   "D Persaud",
+   "<b>K. Choudhary</b>",
+   "B DeCost",
+   "M Greenwood",
+   "J Hattrick-Simpers"
+  ],
+  "title": "Exploiting redundancy in large materials datasets for efficient machine learning with less data",
+  "venue": "<i>Nature Communications</i> <b>14</b> (1), 7283 (2023).",
+  "doi": "https://doi.org/10.1038/s41467-023-42992-y"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "F Tavazza",
+   "<b>K. Choudhary</b>",
+   "B DeCost"
+  ],
+  "title": "Approaches for uncertainty quantification of AI-predicted material properties: a comparison",
+  "venue": "Submitted (2023).",
+  "arxiv": "https://arxiv.org/abs/2310.13136"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "KM Jablonka",
+   "Q Ai",
+   "A Al-Feghali",
+   "S Badhwar",
+   "JD Bocarsly",
+   "AM Bran",
+   "S Bringuier",
+   "LC Brinson",
+   "<b>K. Choudhary</b>",
+   "D Circi",
+   "S Cox",
+   "WA de Jong",
+   "ML Evans",
+   "N Gastellu",
+   "J Genzling",
+   "MV Gil",
+   "AK Gupta",
+   "Z Hong",
+   "A Imran",
+   "S Kruschwitz",
+   "A Labarre",
+   "J Lála",
+   "T Liu",
+   "S Ma",
+   "S Majumdar",
+   "GW Merz",
+   "N Moitessier",
+   "E Moubarak",
+   "B Mouriño",
+   "B Pelkie",
+   "M Pieler",
+   "MC Ramos",
+   "B Ranković",
+   "SG Rodriques",
+   "JN Sanders",
+   "P Schwaller",
+   "M Schwarting",
+   "J Shi",
+   "B Smit",
+   "BE Smith",
+   "J Van Herck",
+   "C Völker",
+   "L Ward",
+   "S Warren",
+   "B Weiser",
+   "S Zhang",
+   "X Zhang",
+   "GA Zia",
+   "A Scourtas",
+   "KJ Schmidt",
+   "I Foster",
+   "AD White",
+   "B Blaiszik"
+  ],
+  "title": "14 examples of how LLMs can transform materials science and chemistry: a reflection on a large language model hackathon",
+  "venue": "<i>Digital Discovery</i> <b>2</b> (5), 1233-1250 (2023).",
+  "doi": "https://doi.org/10.1039/d3dd00113j",
+  "arxiv": "https://arxiv.org/abs/2306.06283"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "D Wines",
+   "T Xie",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Inverse design of next-generation superconductors using data-driven deep generative models",
+  "venue": "<i>J. Phys. Chem. Lett.</i> <b>14</b> (29), 6630-6638 (2023).",
+  "doi": "https://doi.org/10.1021/acs.jpclett.3c01260",
+  "arxiv": "https://arxiv.org/abs/2304.08446"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "Y Mao",
+   "M Hasan",
+   "A Paul",
+   "V Gupta",
+   "<b>K. Choudhary</b>",
+   "F Tavazza",
+   "W Liao",
+   "A Choudhary",
+   "P Acar",
+   "A Agrawal"
+  ],
+  "title": "An AI-driven microstructure optimization framework for elastic properties of titanium beyond cubic crystal systems",
+  "venue": "<i>npj Computational Materials</i> <b>9</b> (1), 111 (2023).",
+  "doi": "https://doi.org/10.1038/s41524-023-01067-8"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "K Li",
+   "B DeCost",
+   "<b>K. Choudhary</b>",
+   "M Greenwood",
+   "J Hattrick-Simpers"
+  ],
+  "title": "A critical examination of robustness and generalizability of machine learning prediction of materials properties",
+  "venue": "<i>npj Computational Materials</i> <b>9</b> (1), 55 (2023).",
+  "doi": "https://doi.org/10.1038/s41524-023-01012-9",
+  "arxiv": "https://arxiv.org/abs/2210.13597"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "KF Garrity",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Fast and accurate prediction of material properties with three-body tight-binding model for the periodic table",
+  "venue": "<i>Physical Review Materials</i> <b>7</b> (4), 044603 (2023).",
+  "doi": "https://doi.org/10.1103/physrevmaterials.7.044603",
+  "arxiv": "https://arxiv.org/abs/2112.11585"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "V Gupta",
+   "<b>K. Choudhary</b>",
+   "Y Mao",
+   "K Wang",
+   "F Tavazza",
+   "C Campbell",
+   "W Liao",
+   "A Choudhary",
+   "A Agrawal"
+  ],
+  "title": "MPpredictor: An artificial intelligence-driven web tool for composition-based material property prediction",
+  "venue": "<i>J. Chem. Inf. Model.</i> <b>63</b> (7), 1865 (2023).",
+  "doi": "https://doi.org/10.1021/acs.jcim.3c00307"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "A Rodriguez",
+   "C Lin",
+   "H Yang",
+   "M Al-Fahdi",
+   "C Shen",
+   "<b>K. Choudhary</b>",
+   "Y Zhao",
+   "J Hu",
+   "B Cao",
+   "H Zhang",
+   "M Hu"
+  ],
+  "title": "Million-scale data integrated deep neural network for phonon properties of heuslers spanning the periodic table",
+  "venue": "<i>npj Computational Materials</i> <b>9</b> (1), 20 (2023).",
+  "doi": "https://doi.org/10.1038/s41524-023-00974-0"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "R Gurunathan",
+   "<b>K. Choudhary</b>",
+   "F Tavazza"
+  ],
+  "title": "Rapid prediction of phonon structure and properties using the atomistic line graph neural network (ALIGNN)",
+  "venue": "<i>Physical Review Materials</i> <b>7</b> (2), 023803 (2023).",
+  "doi": "https://doi.org/10.1103/physrevmaterials.7.023803",
+  "arxiv": "https://arxiv.org/abs/2207.12510"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "D Wines",
+   "<b>K. Choudhary</b>",
+   "AJ Biacchi",
+   "KF Garrity",
+   "F Tavazza"
+  ],
+  "title": "High-throughput DFT-based discovery of next generation two-dimensional (2D) superconductors",
+  "venue": "<i>Nano Letters</i> <b>23</b> (3), 969 (2023).",
+  "doi": "https://doi.org/10.1021/acs.nanolett.2c04420",
+  "arxiv": "https://arxiv.org/abs/2211.05254"
+ },
+ {
+  "year": 2023,
+  "authors": [
+   "D Wines",
+   "<b>K. Choudhary</b>",
+   "F Tavazza"
+  ],
+  "title": "Systematic DFT+U and quantum Monte Carlo benchmark of magnetic two-dimensional (2D) CrX<sub>3</sub> (X = I, Br, Cl, F)",
+  "venue": "<i>J. Phys. Chem. C</i> <b>127</b> (2) (2023).",
+  "doi": "https://doi.org/10.1021/acs.jpcc.2c06733"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "B DeCost",
+   "C Chen",
+   "A Jain",
+   "F Tavazza",
+   "R Cohn",
+   "CW Park",
+   "A Choudhary",
+   "A Agrawal",
+   "SJL Billinge",
+   "E Holm",
+   "SP Ong",
+   "C Wolverton"
+  ],
+  "title": "Recent advances and applications of deep learning methods in materials science",
+  "venue": "<i>npj Computational Materials</i> <b>8</b> (1), 59 (2022).",
+  "doi": "https://doi.org/10.1038/s41524-022-00734-6",
+  "arxiv": "https://arxiv.org/abs/2110.14820"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "K Garrity"
+  ],
+  "title": "Designing high-Tc superconductors with BCS-inspired screening, density functional theory, and deep-learning",
+  "venue": "<i>npj Computational Materials</i> <b>8</b> (1), 244 (2022).",
+  "doi": "https://doi.org/10.1038/s41524-022-00933-1",
+  "arxiv": "https://arxiv.org/abs/2205.00060"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "T Yildirim",
+   "DW Siderius",
+   "AG Kusne",
+   "A McDannald",
+   "DL Ortiz-Montalvo"
+  ],
+  "title": "Graph neural network predictions of metal organic framework CO<sub>2</sub> adsorption properties",
+  "venue": "<i>Computational Materials Science</i> <b>210</b>, 111388 (2022).",
+  "doi": "https://doi.org/10.1016/j.commatsci.2022.111388",
+  "arxiv": "https://arxiv.org/abs/2112.10231"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "A McDannald",
+   "H Joress",
+   "B DeCost",
+   "AE Baumann",
+   "AG Kusne",
+   "<b>K. Choudhary</b>",
+   "T Yildirim",
+   "DW Siderius",
+   "W Wong-Ng",
+   "AJ Allen",
+   "CM Stafford",
+   "DL Ortiz-Montalvo"
+  ],
+  "title": "Reproducible sorbent materials foundry for carbon capture at scale",
+  "venue": "<i>Cell Reports Physical Science</i> <b>3</b> (10) (2022).",
+  "doi": "https://doi.org/10.1016/j.xcrp.2022.101063",
+  "arxiv": "https://arxiv.org/abs/2207.12467"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "N Nguyen",
+   "SYV Louis",
+   "L Wei",
+   "<b>K. Choudhary</b>",
+   "M Hu",
+   "J Hu"
+  ],
+  "title": "Predicting lattice vibrational frequencies using deep graph neural networks",
+  "venue": "<i>ACS Omega</i> <b>7</b> (30), 26641 (2022).",
+  "doi": "https://doi.org/10.1021/acsomega.2c02765"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "J Ojih",
+   "M Al-Fahdi",
+   "AD Rodriguez",
+   "<b>K. Choudhary</b>",
+   "M Hu"
+  ],
+  "title": "Efficiently searching extreme mechanical properties via boundless objective-free exploration and minimal first-principles calculations",
+  "venue": "<i>npj Computational Materials</i> <b>8</b> (1), 143 (2022).",
+  "doi": "https://doi.org/10.1038/s41524-022-00836-1"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "H Ucar",
+   "D Paudyal",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Machine learning predicted magnetic entropy change using chemical descriptors across a large compositional landscape",
+  "venue": "<i>Computational Materials Science</i> <b>209</b>, 111414 (2022).",
+  "doi": "https://doi.org/10.1016/j.commatsci.2022.111414"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "M Hasan",
+   "Y Mao",
+   "<b>K. Choudhary</b>",
+   "F Tavazza",
+   "A Choudhary",
+   "A Agrawal",
+   "P Acar"
+  ],
+  "title": "Data-driven multi-scale modeling and optimization for elastic properties of cubic microstructures",
+  "venue": "<i>Integrating Materials and Manufacturing Innovation</i> <b>11</b> (2), 230-240 (2022).",
+  "doi": "https://doi.org/10.1007/s40192-022-00258-3"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "PR Kaundinya",
+   "<b>K. Choudhary</b>",
+   "SR Kalidindi"
+  ],
+  "title": "Prediction of the electron density of states for crystalline compounds with Atomistic Line Graph Neural Networks (ALIGNN)",
+  "venue": "<i>JOM</i> <b>74</b> (4), 1395-1405 (2022).",
+  "doi": "https://doi.org/10.1007/s11837-022-05199-y",
+  "arxiv": "https://arxiv.org/abs/2201.08348"
+ },
+ {
+  "year": 2022,
+  "authors": [
+   "FQ Wang",
+   "<b>K. Choudhary</b>",
+   "Y Liu",
+   "J Hu",
+   "M Hu"
+  ],
+  "title": "Large scale dataset of real space electronic charge density of cubic inorganic materials from density functional theory (DFT) calculations",
+  "venue": "<i>Scientific Data</i> <b>9</b> (1), 59 (2022).",
+  "doi": "https://doi.org/10.1038/s41597-022-01158-z"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "B DeCost"
+  ],
+  "title": "Atomistic line graph neural network for improved materials property predictions",
+  "venue": "<i>npj Computational Materials</i> <b>7</b> (1), 185 (2021).",
+  "doi": "https://doi.org/10.1038/s41524-021-00650-1",
+  "arxiv": "https://arxiv.org/abs/2106.01829"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Quantum computation for predicting electron and phonon properties of solids",
+  "venue": "<i>J. Phys.: Condens. Matter</i> <b>33</b> (38), 385501 (2021).",
+  "doi": "https://doi.org/10.1088/1361-648x/ac1154",
+  "arxiv": "https://arxiv.org/abs/2102.11452"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "F Tavazza"
+  ],
+  "title": "Predicting anomalous quantum confinement effect in van der Waals materials",
+  "venue": "<i>Physical Review Materials</i> <b>5</b> (5), 054602 (2021).",
+  "doi": "https://doi.org/10.1103/physrevmaterials.5.054602",
+  "arxiv": "https://arxiv.org/abs/2011.10139"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "KF Garrity",
+   "NJ Ghimire",
+   "N Anand",
+   "F Tavazza"
+  ],
+  "title": "High-throughput search for magnetic topological materials using spin-orbit spillage, machine learning, and experiments",
+  "venue": "<i>Physical Review B</i> <b>103</b> (15), 155131 (2021).",
+  "doi": "https://doi.org/10.1103/physrevb.103.155131",
+  "arxiv": "https://arxiv.org/abs/2102.00237"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "KF Garrity",
+   "C Camp",
+   "SV Kalinin",
+   "R Vasudevan",
+   "M Ziatdinov",
+   "F Tavazza"
+  ],
+  "title": "Computational scanning tunneling microscope image database",
+  "venue": "<i>Scientific Data</i> <b>8</b> (1), 57 (2021).",
+  "doi": "https://doi.org/10.1038/s41597-021-00824-y"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "F Tavazza",
+   "B DeCost",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Uncertainty prediction for machine learning models of material properties",
+  "venue": "<i>ACS Omega</i> <b>6</b> (48), 32431 (2021).",
+  "doi": "https://doi.org/10.1021/acsomega.1c03752",
+  "arxiv": "https://arxiv.org/abs/2107.07997"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "V Gupta",
+   "<b>K. Choudhary</b>",
+   "F Tavazza",
+   "C Campbell",
+   "W Liao",
+   "A Choudhary",
+   "A Agrawal"
+  ],
+  "title": "Cross-property deep transfer learning framework for enhanced predictive analytics on small materials data",
+  "venue": "<i>Nature Communications</i> <b>12</b> (1), 6595 (2021).",
+  "doi": "https://doi.org/10.1038/s41467-021-26921-5"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "V Stanev",
+   "<b>K. Choudhary</b>",
+   "AG Kusne",
+   "J Paglione",
+   "I Takeuchi"
+  ],
+  "title": "Artificial intelligence for search and discovery of quantum materials",
+  "venue": "<i>Communications Materials</i> <b>2</b> (1), 105 (2021).",
+  "doi": "https://doi.org/10.1038/s43246-021-00209-z"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "CW Andersen",
+   "R Armiento",
+   "E Blokhin",
+   "GJ Conduit",
+   "S Dwaraknath",
+   "ML Evans",
+   "Á Fekete",
+   "A Gopakumar",
+   "S Gražulis",
+   "A Merkys",
+   "F Mohamed",
+   "C Oses",
+   "G Pizzi",
+   "GM Rignanese",
+   "M Scheidgen",
+   "L Talirz",
+   "C Toher",
+   "D Winston",
+   "R Aversa",
+   "<b>K. Choudhary</b>",
+   "P Colinet",
+   "S Curtarolo",
+   "D Di Stefano",
+   "C Draxl",
+   "S Er",
+   "M Esters",
+   "M Fornari",
+   "M Giantomassi",
+   "M Govoni",
+   "G Hautier",
+   "V Hegde",
+   "MK Horton",
+   "P Huck",
+   "G Huhs",
+   "J Hummelshøj",
+   "A Kariryaa",
+   "B Kozinsky",
+   "S Kumbhar",
+   "M Liu",
+   "N Marzari",
+   "AJ Morris",
+   "AA Mostofi",
+   "KA Persson",
+   "G Petretto",
+   "T Purcell",
+   "F Ricci",
+   "F Rose",
+   "M Scheffler",
+   "D Speckhard",
+   "M Uhrin",
+   "A Vaitkus",
+   "P Villars",
+   "D Waroquiers",
+   "C Wolverton",
+   "M Wu",
+   "X Yang"
+  ],
+  "title": "OPTIMADE, an API for exchanging materials data",
+  "venue": "<i>Scientific Data</i> <b>8</b> (1), 217 (2021).",
+  "doi": "https://doi.org/10.1038/s41597-021-00974-z",
+  "arxiv": "https://arxiv.org/abs/2103.02068"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "PR Kaundinya",
+   "<b>K. Choudhary</b>",
+   "SR Kalidindi"
+  ],
+  "title": "Machine learning approaches for feature engineering of the crystal structure: Application to the prediction of the formation energy of cubic compounds",
+  "venue": "<i>Physical Review Materials</i> <b>5</b> (6), 063802 (2021).",
+  "doi": "https://doi.org/10.1103/physrevmaterials.5.063802",
+  "arxiv": "https://arxiv.org/abs/2105.11319"
+ },
+ {
+  "year": 2021,
+  "authors": [
+   "KF Garrity",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Database of Wannier tight-binding Hamiltonians using high-throughput density functional theory",
+  "venue": "<i>Scientific Data</i> <b>8</b> (1), 106 (2021).",
+  "doi": "https://doi.org/10.1038/s41597-021-00885-z",
+  "arxiv": "https://arxiv.org/abs/2007.01205"
+ },
+ {
+  "year": 2020,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "KF Garrity",
+   "ACE Reid",
+   "B DeCost",
+   "AJ Biacchi",
+   "AR Hight Walker",
+   "Z Trautt",
+   "J Hattrick-Simpers",
+   "AG Kusne",
+   "A Centrone",
+   "A Davydov",
+   "J Jiang",
+   "R Pachter",
+   "G Cheon",
+   "E Reed",
+   "A Agrawal",
+   "X Qian",
+   "V Sharma",
+   "H Zhuang",
+   "SV Kalinin",
+   "BG Sumpter",
+   "G Pilania",
+   "P Acar",
+   "S Mandal",
+   "K Haule",
+   "D Vanderbilt",
+   "K Rabe",
+   "F Tavazza"
+  ],
+  "title": "The joint automated repository for various integrated simulations (JARVIS) for data-driven materials design",
+  "venue": "<i>npj Computational Materials</i> <b>6</b> (1), 173 (2020).",
+  "doi": "https://doi.org/10.1038/s41524-020-00440-1",
+  "arxiv": "https://arxiv.org/abs/2007.01831"
+ },
+ {
+  "year": 2020,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "KF Garrity",
+   "F Tavazza"
+  ],
+  "title": "Data-driven discovery of 3D and 2D thermoelectric materials",
+  "venue": "<i>J. Phys.: Condens. Matter</i> <b>32</b> (47), 475501 (2020).",
+  "doi": "https://doi.org/10.1088/1361-648x/aba06b",
+  "arxiv": "https://arxiv.org/abs/1906.06024"
+ },
+ {
+  "year": 2020,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "JN Ansari",
+   "II Mazin",
+   "KL Sauer"
+  ],
+  "title": "Density functional theory-based electric field gradient database",
+  "venue": "<i>Scientific Data</i> <b>7</b> (1), 362 (2020).",
+  "doi": "https://doi.org/10.1038/s41597-020-00707-8",
+  "arxiv": "https://arxiv.org/abs/2005.09255"
+ },
+ {
+  "year": 2020,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "KF Garrity",
+   "V Sharma",
+   "AJ Biacchi",
+   "AR Hight Walker",
+   "F Tavazza"
+  ],
+  "title": "High-throughput density functional perturbation theory and machine learning predictions of infrared, piezoelectric, and dielectric responses",
+  "venue": "<i>npj Computational Materials</i> <b>6</b> (1), 64 (2020).",
+  "doi": "https://doi.org/10.1038/s41524-020-0337-2",
+  "arxiv": "https://arxiv.org/abs/1910.01183"
+ },
+ {
+  "year": 2020,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "KF Garrity",
+   "J Jiang",
+   "R Pachter",
+   "F Tavazza"
+  ],
+  "title": "Computational search for magnetic and non-magnetic 2D topological materials using unified spin-orbit spillage screening",
+  "venue": "<i>npj Computational Materials</i> <b>6</b> (1), 49 (2020).",
+  "doi": "https://doi.org/10.1038/s41524-020-0319-4",
+  "arxiv": "https://arxiv.org/abs/2001.11389"
+ },
+ {
+  "year": 2019,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "M Bercx",
+   "J Jiang",
+   "R Pachter",
+   "D Lamoen",
+   "F Tavazza"
+  ],
+  "title": "Accelerated discovery of efficient solar-cell materials using quantum and machine-learning methods",
+  "venue": "<i>Chemistry of Materials</i> <b>31</b> (15), 5900-5908 (2019).",
+  "doi": "https://doi.org/10.1021/acs.chemmater.9b02166",
+  "arxiv": "https://arxiv.org/abs/1903.06651"
+ },
+ {
+  "year": 2019,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "KF Garrity",
+   "F Tavazza"
+  ],
+  "title": "High-throughput discovery of topologically non-trivial materials using spin-orbit spillage",
+  "venue": "<i>Scientific Reports</i> <b>9</b> (1), 8534 (2019).",
+  "doi": "https://doi.org/10.1038/s41598-019-45028-y",
+  "arxiv": "https://arxiv.org/abs/1810.10640"
+ },
+ {
+  "year": 2019,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "F Tavazza"
+  ],
+  "title": "Convergence and machine learning predictions of Monkhorst-Pack k-points and plane-wave cut-off in high-throughput DFT calculations",
+  "venue": "<i>Computational Materials Science</i> <b>161</b>, 300-308 (2019).",
+  "doi": "https://doi.org/10.1016/j.commatsci.2019.02.006",
+  "arxiv": "https://arxiv.org/abs/1809.01753"
+ },
+ {
+  "year": 2019,
+  "authors": [
+   "D Jha",
+   "<b>K. Choudhary</b>",
+   "F Tavazza",
+   "W Liao",
+   "A Choudhary",
+   "C Campbell",
+   "A Agrawal"
+  ],
+  "title": "Enhancing materials property prediction by leveraging computational and experimental data using deep transfer learning",
+  "venue": "<i>Nature Communications</i> <b>10</b> (1), 5316 (2019).",
+  "doi": "https://doi.org/10.1038/s41467-019-13297-w"
+ },
+ {
+  "year": 2019,
+  "authors": [
+   "Q Zhu",
+   "T Frolov",
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Computational discovery of inorganic electrides from an automated screening",
+  "venue": "<i>Matter</i> <b>1</b> (5), 1293-1303 (2019).",
+  "doi": "https://doi.org/10.1016/j.matt.2019.06.017"
+ },
+ {
+  "year": 2019,
+  "authors": [
+   "RK Vasudevan",
+   "<b>K. Choudhary</b>",
+   "A Mehta",
+   "R Smith",
+   "G Kusne",
+   "F Tavazza",
+   "L Vlcek",
+   "M Ziatdinov",
+   "SV Kalinin",
+   "J Hattrick-Simpers"
+  ],
+  "title": "Materials science in the artificial intelligence age: high-throughput library generation, machine learning, and a pathway from correlations to the underpinning physics",
+  "venue": "<i>MRS Communications</i> <b>9</b> (3), 821-838 (2019).",
+  "doi": "https://doi.org/10.1557/mrc.2019.95"
+ },
+ {
+  "year": 2019,
+  "authors": [
+   "JR Hattrick-Simpers",
+   "A Zakutayev",
+   "SC Barron",
+   "ZT Trautt",
+   "N Nguyen",
+   "<b>K. Choudhary</b>",
+   "B DeCost",
+   "C Phillips",
+   "AG Kusne",
+   "F Yi",
+   "A Mehta",
+   "I Takeuchi",
+   "JD Perkins",
+   "ML Green"
+  ],
+  "title": "An inter-laboratory study of Zn-Sn-Ti-O thin films using high-throughput experimental methods",
+  "venue": "<i>ACS Combinatorial Science</i> <b>21</b> (5), 350-361 (2019).",
+  "doi": "https://doi.org/10.1021/acscombsci.8b00158"
+ },
+ {
+  "year": 2019,
+  "authors": [
+   "P Wang",
+   "MC Peters",
+   "UR Kattner",
+   "<b>K. Choudhary</b>",
+   "GB Olson"
+  ],
+  "title": "Thermodynamic analysis of the topologically close packed σ phase in the Co-Cr system",
+  "venue": "<i>Intermetallics</i> <b>105</b>, 13-20 (2019).",
+  "doi": "https://doi.org/10.1016/j.intermet.2018.11.004"
+ },
+ {
+  "year": 2018,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "AJ Biacchi",
+   "S Ghosh",
+   "L Hale",
+   "ARH Walker",
+   "F Tavazza"
+  ],
+  "title": "High-throughput assessment of vacancy formation and surface energies of materials using classical force-fields",
+  "venue": "<i>J. Phys.: Condens. Matter</i> <b>30</b> (39), 395901 (2018).",
+  "doi": "https://doi.org/10.1088/1361-648x/aadaff",
+  "arxiv": "https://arxiv.org/abs/1804.01024"
+ },
+ {
+  "year": 2018,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "B DeCost",
+   "F Tavazza"
+  ],
+  "title": "Machine learning with force-field-inspired descriptors for materials: Fast screening and mapping energy landscape",
+  "venue": "<i>Physical Review Materials</i> <b>2</b> (8), 083801 (2018).",
+  "doi": "https://doi.org/10.1103/physrevmaterials.2.083801",
+  "arxiv": "https://arxiv.org/abs/1805.07325"
+ },
+ {
+  "year": 2018,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "G Cheon",
+   "E Reed",
+   "F Tavazza"
+  ],
+  "title": "Elastic properties of bulk and low-dimensional materials using van der Waals density functional",
+  "venue": "<i>Physical Review B</i> <b>98</b> (1), 014107 (2018).",
+  "doi": "https://doi.org/10.1103/physrevb.98.014107",
+  "arxiv": "https://arxiv.org/abs/1804.01033"
+ },
+ {
+  "year": 2018,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "Q Zhang",
+   "ACE Reid",
+   "S Chowdhury",
+   "N Van Nguyen",
+   "Z Trautt",
+   "MW Newrock",
+   "FY Congo",
+   "F Tavazza"
+  ],
+  "title": "Computational screening of high-performance optoelectronic materials using OptB88vdW and TB-mBJ formalisms",
+  "venue": "<i>Scientific Data</i> <b>5</b> (1), 180082 (2018).",
+  "doi": "https://doi.org/10.1038/sdata.2018.82",
+  "arxiv": "https://arxiv.org/abs/1804.01032"
+ },
+ {
+  "year": 2018,
+  "authors": [
+   "JJ Gabriel",
+   "S Xie",
+   "<b>K. Choudhary</b>",
+   "M Sexton",
+   "SR Phillpot",
+   "J Xue",
+   "RG Hennig"
+  ],
+  "title": "Candidate replacements for lead in CH<sub>3</sub>NH<sub>3</sub>PbI<sub>3</sub> from first principles calculations",
+  "venue": "<i>Computational Materials Science</i> <b>155</b>, 69-73 (2018).",
+  "doi": "https://doi.org/10.1016/j.commatsci.2018.08.015"
+ },
+ {
+  "year": 2018,
+  "authors": [
+   "JR Hattrick-Simpers",
+   "<b>K. Choudhary</b>",
+   "C Corgnale"
+  ],
+  "title": "A simple constrained machine learning model for predicting high-pressure-hydrogen-compressor materials",
+  "venue": "<i>Molecular Systems Design &amp; Engineering</i> <b>3</b> (3), 509-517 (2018).",
+  "doi": "https://doi.org/10.1039/c8me00005k"
+ },
+ {
+  "year": 2018,
+  "authors": [
+   "AF Fonseca",
+   "T Liang",
+   "D Zhang",
+   "<b>K. Choudhary</b>",
+   "SR Phillpot",
+   "SB Sinnott"
+  ],
+  "title": "Titanium-carbide formation at defective curved graphene-titanium interfaces",
+  "venue": "<i>MRS Advances</i> <b>3</b> (8-9), 457-462 (2018).",
+  "doi": "https://doi.org/10.1557/adv.2018.115"
+ },
+ {
+  "year": 2017,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "I Kalish",
+   "R Beams",
+   "F Tavazza"
+  ],
+  "title": "High-throughput identification and characterization of two-dimensional materials using density functional theory",
+  "venue": "<i>Scientific Reports</i> <b>7</b> (1), 5179 (2017).",
+  "doi": "https://doi.org/10.1038/s41598-017-05402-0"
+ },
+ {
+  "year": 2017,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "FYP Congo",
+   "T Liang",
+   "C Becker",
+   "RG Hennig",
+   "F Tavazza"
+  ],
+  "title": "Evaluation and comparison of classical interatomic potentials through a user-friendly interactive web-interface",
+  "venue": "<i>Scientific Data</i> <b>4</b> (1), 160125 (2017).",
+  "doi": "https://doi.org/10.1038/sdata.2016.125"
+ },
+ {
+  "year": 2017,
+  "authors": [
+   "AF Fonseca",
+   "T Liang",
+   "D Zhang",
+   "<b>K. Choudhary</b>",
+   "SR Phillpot",
+   "SB Sinnott"
+  ],
+  "title": "Graphene-titanium interfaces from molecular dynamics simulations",
+  "venue": "<i>ACS Applied Materials &amp; Interfaces</i> <b>9</b> (38), 33288-33297 (2017).",
+  "doi": "https://doi.org/10.1021/acsami.7b09469"
+ },
+ {
+  "year": 2017,
+  "authors": [
+   "S Mondal",
+   "<b>K. Choudhary</b>",
+   "S Pal",
+   "AK Bandyopadhyay",
+   "S Das",
+   "T Chakraborty"
+  ],
+  "title": "First-principles study of LiNb<sub>x</sub>M<sub>1-x</sub>O<sub>3</sub>, M = V, W, Ta, Mo for holographic memory applications",
+  "venue": "Submitted (2017)."
+ },
+ {
+  "year": 2016,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "T Liang",
+   "K Mathew",
+   "B Revard",
+   "A Chernatynskiy",
+   "SR Phillpot",
+   "RG Hennig",
+   "SB Sinnott"
+  ],
+  "title": "Dynamical properties of AlN nanostructures and heterogeneous interfaces predicted using COMB potentials",
+  "venue": "<i>Computational Materials Science</i> <b>113</b>, 80-87 (2016).",
+  "doi": "https://doi.org/10.1016/j.commatsci.2015.11.025"
+ },
+ {
+  "year": 2016,
+  "authors": [
+   "R Beams",
+   "LG Cançado",
+   "S Krylyuk",
+   "I Kalish",
+   "B Kalanyan",
+   "AK Singh",
+   "<b>K. Choudhary</b>",
+   "A Bruma",
+   "PM Vora",
+   "F Tavazza",
+   "AV Davydov",
+   "SJ Stranick"
+  ],
+  "title": "Characterization of few-layer 1T′ MoTe<sub>2</sub> by polarization-resolved second harmonic generation and Raman scattering",
+  "venue": "<i>ACS Nano</i> <b>10</b> (10), 9626 (2016).",
+  "doi": "https://doi.org/10.1021/acsnano.6b05127"
+ },
+ {
+  "year": 2016,
+  "authors": [
+   "K Mathew",
+   "AK Singh",
+   "JJ Gabriel",
+   "<b>K. Choudhary</b>",
+   "SB Sinnott",
+   "AV Davydov",
+   "F Tavazza",
+   "RG Hennig"
+  ],
+  "title": "MPInterfaces: A Materials Project based Python tool for high-throughput computational screening of interfacial systems",
+  "venue": "<i>Computational Materials Science</i> <b>122</b>, 183-190 (2016).",
+  "doi": "https://doi.org/10.1016/j.commatsci.2016.05.020",
+  "arxiv": "https://arxiv.org/abs/1602.07784"
+ },
+ {
+  "year": 2016,
+  "authors": [
+   "T Liang",
+   "M Ashton",
+   "<b>K. Choudhary</b>",
+   "D Zhang",
+   "AF Fonseca",
+   "BC Revard",
+   "RG Hennig",
+   "SR Phillpot",
+   "SB Sinnott"
+  ],
+  "title": "Properties of Ti/TiC interfaces from molecular dynamics simulations",
+  "venue": "<i>J. Phys. Chem. C</i> <b>120</b> (23), 12530-12538 (2016).",
+  "doi": "https://doi.org/10.1021/acs.jpcc.6b02763"
+ },
+ {
+  "year": 2016,
+  "authors": [
+   "S Das",
+   "<b>K. Choudhary</b>",
+   "A Chernatynskiy",
+   "H Choi Yim",
+   "AK Bandyopadhyay",
+   "S Mukherjee"
+  ],
+  "title": "Spin-exchange interaction between transition metals and metalloids in soft-ferromagnetic metallic glasses",
+  "venue": "<i>J. Phys.: Condens. Matter</i> <b>28</b> (21), 216003 (2016).",
+  "doi": "https://doi.org/10.1088/0953-8984/28/21/216003"
+ },
+ {
+  "year": 2016,
+  "authors": [
+   "AF Fonseca",
+   "T Liang",
+   "D Zhang",
+   "<b>K. Choudhary</b>",
+   "SB Sinnott"
+  ],
+  "title": "Probing the accuracy of reactive and non-reactive force fields to describe physical and chemical properties of graphene-oxide",
+  "venue": "<i>Computational Materials Science</i> <b>114</b>, 236-243 (2016).",
+  "doi": "https://doi.org/10.1016/j.commatsci.2015.12.030"
+ },
+ {
+  "year": 2016,
+  "authors": [
+   "A Bandyopadhyay",
+   "A Bhattacharya",
+   "<b>K. Choudhary</b>",
+   "S Das"
+  ],
+  "title": "Effective Mass in Bose-Einstein Condensation in the Bound State and Phonon Propagation in the Unbound States",
+  "venue": "Submitted (2016).",
+  "arxiv": "https://arxiv.org/abs/1612.09494"
+ },
+ {
+  "year": 2016,
+  "authors": [
+   "A Bhattacharya",
+   "<b>K. Choudhary</b>",
+   "S Das",
+   "L Vu-Quoc",
+   "AK Bandyopadhyay"
+  ],
+  "title": "Non-Linear Modes in Lithium Niobate Ferroelectrics with niobium antisite defects",
+  "venue": "Submitted (2016).",
+  "arxiv": "https://arxiv.org/abs/1612.04860"
+ },
+ {
+  "year": 2015,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "A Chernatynskiy",
+   "K Mathew",
+   "EW Bucholz",
+   "SR Phillpot",
+   "SB Sinnott",
+   "RG Hennig"
+  ],
+  "title": "Computational discovery of lanthanide doped and Co-doped Y<sub>3</sub>Al<sub>5</sub>O<sub>12</sub> for optoelectronic applications",
+  "venue": "<i>Applied Physics Letters</i> <b>107</b> (11), 112109 (2015).",
+  "doi": "https://doi.org/10.1063/1.4929434"
+ },
+ {
+  "year": 2015,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "T Liang",
+   "A Chernatynskiy",
+   "SR Phillpot",
+   "SB Sinnott"
+  ],
+  "title": "Charge optimized many-body (COMB) potential for Al<sub>2</sub>O<sub>3</sub> materials, interfaces, and nanostructures",
+  "venue": "<i>J. Phys.: Condens. Matter</i> <b>27</b> (30), 305004 (2015).",
+  "doi": "https://doi.org/10.1088/0953-8984/27/30/305004"
+ },
+ {
+  "year": 2015,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "T Liang",
+   "A Chernatynskiy",
+   "Z Lu",
+   "A Goyal",
+   "SR Phillpot",
+   "SB Sinnott"
+  ],
+  "title": "Charge optimized many-body potential for aluminum",
+  "venue": "<i>J. Phys.: Condens. Matter</i> <b>27</b> (1), 015003 (2015).",
+  "doi": "https://doi.org/10.1088/0953-8984/27/1/015003"
+ },
+ {
+  "year": 2015,
+  "authors": [
+   "<b>K. Choudhary</b>"
+  ],
+  "title": "Identification of potential replacement materials for lead in CH<sub>3</sub>NH<sub>3</sub>PbI<sub>3</sub> using first principle calculations",
+  "venue": "Submitted (2015).",
+  "arxiv": "https://arxiv.org/abs/1505.01238"
+ },
+ {
+  "year": 2015,
+  "authors": [
+   "A Kumar",
+   "A Chernatynskiy",
+   "T Liang",
+   "<b>K. Choudhary</b>",
+   "MJ Noordhoek",
+   "YT Cheng",
+   "SR Phillpot",
+   "SB Sinnott"
+  ],
+  "title": "Charge optimized many-body (COMB) potential for dynamical simulation of Ni-Al phases",
+  "venue": "<i>J. Phys.: Condens. Matter</i> <b>27</b> (33), 336302 (2015).",
+  "doi": "https://doi.org/10.1088/0953-8984/27/33/336302"
+ },
+ {
+  "year": 2014,
+  "authors": [
+   "N Anand",
+   "S Buvaev",
+   "AF Hebard",
+   "DB Tanner",
+   "Z Chen",
+   "Z Li",
+   "<b>K. Choudhary</b>",
+   "SB Sinnott",
+   "G Gu",
+   "C Martin"
+  ],
+  "title": "Temperature-driven band inversion in Pb<sub>0.77</sub>Sn<sub>0.23</sub>Se: Optical and Hall effect studies",
+  "venue": "<i>Physical Review B</i> <b>90</b> (23), 235143 (2014).",
+  "doi": "https://doi.org/10.1103/PhysRevB.90.235143"
+ },
+ {
+  "year": 2014,
+  "authors": [
+   "R Roy",
+   "P Giri",
+   "B Das",
+   "<b>K. Choudhary</b>",
+   "A Ghosal",
+   "AK Bandyopadhyay"
+  ],
+  "title": "Bound to unbound state route and propagation of dark solitons showing acoustical memory",
+  "venue": "<i>AIP Advances</i> <b>4</b> (8) (2014).",
+  "doi": "https://doi.org/10.1063/1.4891466"
+ },
+ {
+  "year": 2014,
+  "authors": [
+   "YT Cheng",
+   "T Liang",
+   "X Nie",
+   "<b>K. Choudhary</b>",
+   "SR Phillpot",
+   "A Asthagiri",
+   "SB Sinnott"
+  ],
+  "title": "Cu cluster deposition on ZnO (101̄0): Morphology and growth mode predicted from molecular dynamics simulations",
+  "venue": "<i>Surface Science</i> <b>621</b>, 109-116 (2014).",
+  "doi": "https://doi.org/10.1016/j.susc.2013.10.025"
+ },
+ {
+  "year": 2013,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "LB Hill",
+   "C Glosser",
+   "TW Kemper",
+   "EW Bucholz",
+   "SB Sinnott"
+  ],
+  "title": "Atomic-scale quantification of the chemical modification of polystyrene through S, SC, and SH deposition from molecular dynamics simulations",
+  "venue": "<i>J. Phys. Chem. C</i> <b>117</b> (23), 12103-12110 (2013).",
+  "doi": "https://doi.org/10.1021/jp401143h"
+ },
+ {
+  "year": 2013,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "LB Hill",
+   "TW Kemper",
+   "SB Sinnott"
+  ],
+  "title": "Mechanisms for hyperthermal polyatomic hydrocarbon modification of PMMA surfaces from molecular dynamics simulations",
+  "venue": "<i>J. Vac. Sci. Technol. A</i> <b>31</b> (6), 061403 (2013).",
+  "doi": "https://doi.org/10.1116/1.4823477"
+ },
+ {
+  "year": 2013,
+  "authors": [
+   "A Biswas",
+   "S Adhikar",
+   "<b>K. Choudhary</b>",
+   "R Basu",
+   "AK Bandyopadhyay",
+   "AK Bhattacharjee",
+   "D Mandal"
+  ],
+  "title": "Quantum breathers in lithium tantalate ferroelectrics",
+  "venue": "<i>Applied Nanoscience</i> <b>3</b> (4), 343-355 (2013).",
+  "doi": "https://doi.org/10.1007/s13204-012-0132-6"
+ },
+ {
+  "year": 2013,
+  "authors": [
+   "P Biswas",
+   "S Das",
+   "P Sarkar",
+   "<b>K. Choudhary</b>",
+   "P Baidya",
+   "P Giri",
+   "A Ghosal",
+   "AK Bandyopadhyay"
+  ],
+  "title": "Rectification of energy transport in nonlinear metamaterials via ratchets",
+  "venue": "<i>J. Phys. D: Appl. Phys.</i> <b>46</b> (20), 205102 (2013).",
+  "doi": "https://doi.org/10.1088/0022-3727/46/20/205102"
+ },
+ {
+  "year": 2012,
+  "authors": [
+   "<b>K. Choudhary</b>",
+   "S Adhikari",
+   "A Biswas",
+   "A Ghosal",
+   "AK Bandyopadhyay"
+  ],
+  "title": "Fano resonance due to discrete breather in nonlinear Klein-Gordon lattice in metamaterials",
+  "venue": "<i>J. Opt. Soc. Am. B</i> <b>29</b> (9), 2414-2419 (2012).",
+  "doi": "https://doi.org/10.1364/josab.29.002414"
+ },
+ {
+  "year": 2012,
+  "authors": [
+   "P Giri",
+   "<b>K. Choudhary</b>",
+   "A Dey",
+   "A Biswas",
+   "A Ghosal",
+   "AK Bandyopadhyay"
+  ],
+  "title": "Discrete energy levels of bright solitons in lithium niobate ferroelectrics",
+  "venue": "<i>Physical Review B</i> <b>86</b> (18), 184101 (2012).",
+  "doi": "https://doi.org/10.1103/physrevb.86.184101"
+ },
+ {
+  "year": 2012,
+  "authors": [
+   "B Mandal",
+   "S Adhikari",
+   "R Basu",
+   "<b>K. Choudhary</b>",
+   "SJ Mandal",
+   "A Biswas",
+   "AK Bandyopadhyay",
+   "AK Bhattacharjee",
+   "D Mandal"
+  ],
+  "title": "Role of coupling of discrete breathers in split-ring-resonator-based metamaterials",
+  "venue": "<i>Physica Scripta</i> <b>86</b> (1), 015601 (2012).",
+  "doi": "https://doi.org/10.1088/0031-8949/86/01/015601"
+ },
+ {
+  "year": 2012,
+  "authors": [
+   "A Biswas",
+   "<b>K. Choudhary</b>",
+   "AK Bandyopadhyay",
+   "AK Bhattacharjee",
+   "D Mandal"
+  ],
+  "title": "Phonon bound state and critical limit of soliton motion in ferroelectrics",
+  "venue": "<i>J. Optoelectron. Adv. Mater.</i> <b>14</b> (9), 732 (2012)."
+ },
+ {
+  "year": 2012,
+  "authors": [
+   "B Mandal",
+   "A Biswas",
+   "<b>K. Choudhary</b>",
+   "SJ Mandal",
+   "AK Bandyopadhyay",
+   "AK Bhattacharjee",
+   "D Mandal"
+  ],
+  "title": "Nonlinear Effects and Multisolitons in Metamaterials",
+  "venue": "<i>Procedia Technology</i> <b>4</b>, 641-645 (2012).",
+  "doi": "https://doi.org/10.1016/j.protcy.2012.05.103"
+ },
+ {
+  "year": 2012,
+  "authors": [
+   "B Mandal",
+   "S Adhikari",
+   "<b>K. Choudhary</b>",
+   "A Dey",
+   "A Biswas",
+   "AK Bandyopadhyay",
+   "AK Bhattacharjee",
+   "D Mandal"
+  ],
+  "title": "Femtosecond response of quantum discrete breathers in SRR based metamaterials and the role of dielectric permittivity",
+  "venue": "<i>Quantum Physics Letters</i> <b>1</b> (2) (2012)."
+ },
+ {
+  "year": 2012,
+  "authors": [
+   "SJ Mandal",
+   "A Biswas",
+   "<b>K. Choudhary</b>",
+   "AK Bandyopadhyay",
+   "AK Bhattacharje",
+   "D Mandal"
+  ],
+  "title": "THz response of split-ring-resonator based on nonlinear metamaterials",
+  "venue": "<i>J. Electron Devices</i> <b>16</b>, 1321-1325 (2012)."
+ },
+ {
+  "year": 2012,
+  "authors": [
+   "P Dey",
+   "A Rafique",
+   "S Adhikari",
+   "S Ghosal",
+   "SB Das",
+   "<b>K. Choudhary</b>",
+   "A Biswas",
+   "AK Bandyopadhyay",
+   "S Mandal"
+  ],
+  "title": "An SOI LDMOS for better switch application increasing the drift region of an N-MOS: a comparative study",
+  "venue": "<i>J. Electron Devices</i> <b>14</b>, 1142-1150 (2012)."
+ },
+ {
+  "year": 2011,
+  "authors": [
+   "P Giri",
+   "<b>K. Choudhary</b>",
+   "AS Gupta",
+   "AK Bandyopadhyay",
+   "AR McGurn"
+  ],
+  "title": "Klein-Gordon equation approach to nonlinear split-ring resonator based metamaterials: One-dimensional systems",
+  "venue": "<i>Physical Review B</i> <b>84</b> (15), 155429 (2011).",
+  "doi": "https://doi.org/10.1103/physrevb.84.155429"
+ },
+ {
+  "year": 2011,
+  "authors": [
+   "SJ Mandal",
+   "<b>K. Choudhary</b>",
+   "A Biswas",
+   "AK Bandyopadhyay",
+   "AK Bhattacharjee",
+   "D Mandal"
+  ],
+  "title": "Quantum breathers in Klein-Gordon lattice: Non-periodic boundary condition approach",
+  "venue": "<i>J. Appl. Phys.</i> <b>110</b> (12) (2011).",
+  "doi": "https://doi.org/10.1063/1.3666013"
+ },
+ {
+  "year": 2011,
+  "authors": [
+   "A Biswas",
+   "<b>K. Choudhary</b>",
+   "AK Bandyopadhyay",
+   "AK Bhattacharjee",
+   "D Mandal"
+  ],
+  "title": "Quantum pinning-transition due to charge defects in ferroelectrics",
+  "venue": "<i>J. Appl. Phys.</i> <b>110</b> (2) (2011).",
+  "doi": "https://doi.org/10.1063/1.3607298"
+ },
+ {
+  "year": 2011,
+  "authors": [
+   "P Giri",
+   "<b>K. Choudhary</b>",
+   "A Sengupta",
+   "AK Bandyopadhyay",
+   "PC Ray"
+  ],
+  "title": "Discrete breathers in nonlinear LiNbO<sub>3</sub>-type ferroelectrics",
+  "venue": "<i>J. Appl. Phys.</i> <b>109</b> (5) (2011).",
+  "doi": "https://doi.org/10.1063/1.3552909"
+ },
+ {
+  "year": 2011,
+  "authors": [
+   "P Giri",
+   "S Ghosh",
+   "<b>K. Choudhary</b>",
+   "M Alam",
+   "AK Bandyopadhyay",
+   "PC Ray"
+  ],
+  "title": "Importance of damping on nanoswitching in LiNbO<sub>3</sub>-type ferroelectrics",
+  "venue": "<i>Physica Scripta</i> <b>83</b> (1), 015702 (2011).",
+  "doi": "https://doi.org/10.1088/0031-8949/83/01/015702"
+ },
+ {
+  "year": 2011,
+  "authors": [
+   "A Biswas",
+   "<b>K. Choudhary</b>",
+   "AK Bandyopadhyay",
+   "AK Bhattacharjee",
+   "D Mandal"
+  ],
+  "title": "Dissipative breathers modes in nano-ferroelectrics",
+  "venue": "<i>J. Electron Devices</i> <b>10</b>, 423-428 (2011)."
+ }
+]
