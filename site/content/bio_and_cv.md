@@ -37,7 +37,7 @@ From 2015 to 2025 he was at the National Institute of Standards and Technology (
 **Ph.D. students:** Jaehyung Lee, Charles Rhys Campbell, Anuj Waje
 **Undergraduate researchers:** Kent Zhang, Justin Ely (ECE); Akshaya Ajith, Shrijani Buruganahalli (MSE); Seojun Kwon (Chemical & Biomolecular Engineering)
 **Past postdocs (NIST):** Nia Pollard, Daniel Wines, In Jun Park, Viviana Faride Dovale Farelo, Yasir Mahmood, Ramya Gurunathan
-**Past Ph.D. mentees (collaborating universities):** Dipendra Jha, Vishu Gupta (Northwestern); Jaafar Ansari (George Mason); Prathik R. Kaundinya, Pranoy Ray (Georgia Tech); Joshua Gabriel (Florida); Md Habibur Rahman (Purdue); Shih Han Wang (Virginia Tech)
+**Past Ph.D. mentees (collaborating universities):** Dipendra Jha, Vishu Gupta, Youjia Li, Muhammed Nur Talha Kılıç, Sayak Chakraborty (Northwestern); Jaafar Ansari (George Mason); Prathik R. Kaundinya, Pranoy Ray (Georgia Tech); Joshua Gabriel (Florida); Md Habibur Rahman (Purdue); Shih Han Wang (Virginia Tech)
 
 ## Service
 
