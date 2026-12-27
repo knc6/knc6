@@ -115,14 +115,12 @@ def publications(pubs):
     years = sorted({p["year"] for p in pubs}, reverse=True)
     n = len(pubs)
     parts = [
-        '<p><strong>K. Choudhary</strong> in bold; <u>underlined</u> authors are students in my group '
-        "(† Ph.D. student, ‡ undergraduate researcher). Full list on "
-        '<a href="https://scholar.google.com/citations?user=klhV2BIAAAAJ&amp;hl=en">Google Scholar</a>.</p>',
+        '<p>Full list on <a href="https://scholar.google.com/citations?user=klhV2BIAAAAJ&amp;hl=en">Google Scholar</a>.</p>',
         '<input id="q" type="search" placeholder="Filter %d publications">' % n,
     ]
     for y in years:
         items = [p for p in pubs if p["year"] == y]
-        parts.append('<div class="yearblock"><div class="yearlabel">%d</div><ol reversed start="%d">' % (y, n))
+        parts.append('<div class="yearblock"><div class="yearlabel">%d <small>[%d]</small></div><ol reversed start="%d">' % (y, len(items), n))
         for p in items:
             links = []
             for key, label in (("doi", "Journal"), ("arxiv", "arXiv"), ("chemrxiv", "ChemRxiv")):
@@ -153,7 +151,7 @@ def talks(src):
         '<a href="https://www.youtube.com/watch?v=oOVcCC-t3Mg&amp;list=PLjf6vHVv7AoIInHvTF2PPe7F6h5r71l0g">YouTube</a>.</p>',
     ]
     for year, items in groups:
-        parts.append('<div class="yearblock"><div class="yearlabel">%s</div><ol reversed start="%d">' % (year, n))
+        parts.append('<div class="yearblock"><div class="yearlabel">%s <small>[%d]</small></div><ol reversed start="%d">' % (year, len(items), n))
         parts.extend("<li>%s</li>" % it for it in items)
         parts.append("</ol></div>")
         n -= len(items)

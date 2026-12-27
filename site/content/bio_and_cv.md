@@ -21,7 +21,7 @@ From 2015 to 2025 he was at the National Institute of Standards and Technology (
 ## Education
 
 ::: timeline
-2015 | Ph.D., Materials Science and Engineering | University of Florida · Thesis: *Computational Design of Surfaces, Nanostructures and Optoelectronic Materials*
+2015 | Ph.D., Materials Science and Engineering | University of Florida · Dissertation: [*Computational Design of Surfaces, Nanostructures and Optoelectronic Materials*](https://arxiv.org/abs/1605.08388)
 2013 | M.S., Materials Science and Engineering | University of Florida
 2011 | B.Tech., Ceramic Technology | Government College of Engineering and Ceramic Technology, Kolkata, India
 :::

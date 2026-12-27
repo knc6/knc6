@@ -2,11 +2,11 @@
  {
   "year": 2026,
   "authors": [
-   "<u>J Lee</u>†",
-   "<u>J Ely</u>‡",
-   "<u>K Zhang</u>‡",
-   "<u>A Ajith</u>‡",
-   "<u>CR Campbell</u>†",
+   "J Lee",
+   "J Ely",
+   "K Zhang",
+   "A Ajith",
+   "CR Campbell",
    "<b>K. Choudhary</b>"
   ],
   "title": "AGAPI-Agents: An Open-Access Agentic AI Platform for Accelerated Materials Design on AtomGPT.org",
@@ -17,7 +17,7 @@
  {
   "year": 2026,
   "authors": [
-   "<u>CR Campbell</u>†",
+   "CR Campbell",
    "AH Romero",
    "<b>K. Choudhary</b>"
   ],
@@ -29,9 +29,9 @@
  {
   "year": 2026,
   "authors": [
-   "<u>CR Campbell</u>†",
-   "<u>J Ely</u>‡",
-   "<u>J Lee</u>†",
+   "CR Campbell",
+   "J Ely",
+   "J Lee",
    "FM Abel",
    "<b>K. Choudhary</b>"
   ],
@@ -42,20 +42,9 @@
  {
   "year": 2026,
   "authors": [
-   "<u>A Waje</u>†",
-   "E Morrissey",
-   "AH Romero",
-   "<b>K. Choudhary</b>"
-  ],
-  "title": "G2PBench: A Lineage-Aware Benchmark for Bacterial Genotype-to-Phenotype Prediction with Agentic Integration",
-  "venue": "Submitted."
- },
- {
-  "year": 2026,
-  "authors": [
-   "<u>J Lee</u>†",
-   "<u>CR Campbell</u>†",
-   "<u>A Ajith</u>‡",
+   "J Lee",
+   "CR Campbell",
+   "A Ajith",
    "SV Kalinin",
    "C Wolverton",
    "<b>K. Choudhary</b>"
@@ -68,7 +57,7 @@
   "year": 2026,
   "authors": [
    "H Neralla",
-   "<u>J Lee</u>†",
+   "J Lee",
    "AH Romero",
    "<b>K. Choudhary</b>"
   ],
@@ -79,9 +68,9 @@
  {
   "year": 2026,
   "authors": [
-   "<u>A Ajith</u>‡",
-   "<u>J Lee</u>†",
-   "<u>CR Campbell</u>†",
+   "A Ajith",
+   "J Lee",
+   "CR Campbell",
    "<b>K. Choudhary</b>"
   ],
   "title": "SlaKoNet-VQD: A universal Slater-Koster tight-binding Hamiltonian for variational quantum band-structure calculations on near-term hardware",
@@ -91,9 +80,9 @@
  {
   "year": 2026,
   "authors": [
-   "<u>J Lee</u>†",
-   "<u>CR Campbell</u>†",
-   "<u>K Zhang</u>‡",
+   "J Lee",
+   "CR Campbell",
+   "K Zhang",
    "<b>K. Choudhary</b>"
   ],
   "title": "BatteryMat: a hierarchical machine-learning and DFT framework for average-voltage screening of lithium-ion cathode materials",
@@ -104,8 +93,8 @@
   "year": 2026,
   "authors": [
    "FM Abel",
-   "<u>J Lee</u>†",
-   "<u>CR Campbell</u>†",
+   "J Lee",
+   "CR Campbell",
    "<b>K. Choudhary</b>"
   ],
   "title": "RamanGPT maps bidirectionally between crystal structures and Raman spectra of inorganic materials",
@@ -166,7 +155,7 @@
    "M Ahmadi",
    "A Houston",
    "T Bazhirov",
-   "<u>J Lee</u>†",
+   "J Lee",
    "<b>K. Choudhary</b>",
    "G Duscher",
    "S Kalinin"
@@ -453,7 +442,7 @@
    "JR Kitchin",
    "HJ Kulik",
    "S Kwon",
-   "<u>J Lee</u>†",
+   "J Lee",
    "W Li",
    "S Linic",
    "C Liu",
@@ -490,7 +479,7 @@
  {
   "year": 2026,
   "authors": [
-   "<u>J Lee</u>†",
+   "J Lee",
    "<b>K. Choudhary</b>"
   ],
   "title": "Scaling a Universal Graph Neural Network Force Field to Billions of Atoms on Desk-Side GPUs",

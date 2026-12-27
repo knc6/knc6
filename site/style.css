@@ -68,7 +68,7 @@ tr:nth-child(even) td { background: var(--soft); }
 
 /* Publications & talks */
 #q { width: 100%; padding: 10px 14px; font-size: 16px; border: 1px solid #cdd5df; border-radius: 8px; margin: 4px 0 18px; }
-.yearblock { display: grid; grid-template-columns: 90px 1fr; gap: 10px; border-top: 1px solid var(--line); padding-top: 14px; margin-top: 10px; }
+.yearblock { display: grid; grid-template-columns: 140px 1fr; gap: 6px; border-top: 1px solid var(--line); padding-top: 14px; margin-top: 10px; }
 .yearlabel { font: 700 28px/1.2 Georgia, serif; color: var(--sky); position: sticky; top: 10px; align-self: start; }
 .yearblock ol { margin: 0; padding-left: 40px; }
 .yearblock li { margin: 0 0 12px; }
@@ -89,3 +89,4 @@ footer .inner { display: flex; justify-content: space-between; flex-wrap: wrap; 
   .yearlabel { position: static; }
   .banner .name { font-size: 28px; }
 }
+.yearlabel small { font: 600 16px/1.2 "Source Sans 3", "Segoe UI", Arial, sans-serif; color: var(--muted); }
