@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Build the static CV site into _site/ using only the Python standard library.
+"""Build the static website into _site/ using only the Python standard library.
 
-Edit content/cv.md (profile sections), content/talks.md (talks by year) and
-data/publications.json (one record per paper), then push: the GitHub Actions
-workflow runs this script and deploys _site/ to GitHub Pages.
+Pages:
+  content/index.md, bio_and_cv.md, teaching.md, code.md  -> Markdown pages
+  data/publications.json                                 -> publications.html
+  content/talks.md                                       -> talks.html
+
+Edit those files and push; the GitHub Actions workflow runs this script and
+deploys _site/ to GitHub Pages.
 """
 import html
 import json
@@ -14,6 +18,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parent / "_site"
 
+NAV = [
+    ("index.html", "Home"),
+    ("bio_and_cv.html", "Bio and CV"),
+    ("publications.html", "Publications"),
+    ("talks.html", "Talks"),
+    ("teaching.html", "Teaching"),
+    ("code.html", "Code"),
+]
+
 
 def inline(text):
     """Markdown inline syntax -> HTML. Raw HTML in the text is kept as is."""
@@ -23,18 +36,28 @@ def inline(text):
     return text
 
 
-def slug(text):
-    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+def front_matter(src):
+    meta = {}
+    if src.startswith("---"):
+        head, src = src[3:].split("\n---", 1)
+        for line in head.strip().splitlines():
+            k, _, v = line.partition(":")
+            meta[k.strip()] = v.strip()
+    return meta, src
 
 
 def markdown(src):
-    """Minimal Markdown: ## / ### headings, '- ' lists, paragraphs."""
+    """Minimal Markdown: #/##/### headings, '- ' lists, paragraphs.
+
+    Consecutive non-blank lines form one paragraph joined with line breaks.
+    Lines starting with '<' are passed through as raw HTML.
+    """
     out, para, in_list = [], [], False
 
     def flush():
         nonlocal para
         if para:
-            out.append("<p>%s</p>" % inline(" ".join(para)))
+            out.append("<p>%s</p>" % "<br>\n".join(inline(p) for p in para))
             para = []
 
     for line in src.splitlines():
@@ -49,49 +72,48 @@ def markdown(src):
         if in_list:
             out.append("</ul>")
             in_list = False
+        m = re.match(r"(#{1,3}) (.*)", s)
         if not s:
             flush()
-        elif s.startswith("### "):
+        elif m:
             flush()
-            out.append("<h3>%s</h3>" % inline(s[4:]))
-        elif s.startswith("## "):
+            level = len(m.group(1))
+            out.append("<h%d>%s</h%d>" % (level, inline(m.group(2)), level))
+        elif s.startswith("<"):
             flush()
-            title = s[3:]
-            out.append('</section><section id="%s"><h2>%s</h2>' % (slug(title), inline(title)))
+            out.append(s)
         else:
             para.append(s)
     flush()
     if in_list:
         out.append("</ul>")
-    body = "\n".join(out)
-    return body.replace("</section>", "", 1) + "</section>"
+    return "\n".join(out)
 
 
 def publications(pubs):
     years = sorted({p["year"] for p in pubs}, reverse=True)
-    total = len(pubs)
-    n = total
+    n = len(pubs)
     parts = [
-        '<section id="publications"><h2>Publications</h2>',
-        '<p class="note"><b>K. Choudhary</b> in bold; <u>underlined</u> authors are '
-        "students in my group († Ph.D. student, ‡ undergraduate researcher).</p>",
-        '<input id="q" type="search" placeholder="Filter %d publications by title, author, or journal">' % total,
+        "<h1>Publications</h1>",
+        '<p><strong>K. Choudhary</strong> in bold; <u>underlined</u> authors are students in my group '
+        "(† Ph.D. student, ‡ undergraduate researcher). Full list on "
+        '<a href="https://scholar.google.com/citations?user=klhV2BIAAAAJ&amp;hl=en">Google Scholar</a>.</p>',
+        '<input id="q" type="search" placeholder="Filter %d publications">' % n,
     ]
     for y in years:
         items = [p for p in pubs if p["year"] == y]
-        parts.append('<h3 class="year">%d</h3><ol reversed start="%d">' % (y, n))
+        parts.append('<h2 class="year">%d</h2><ol reversed start="%d">' % (y, n))
         for p in items:
             links = []
             for key, label in (("doi", "Journal"), ("arxiv", "arXiv"), ("chemrxiv", "ChemRxiv")):
                 if p.get(key):
                     links.append('<a class="tag" href="%s">%s</a>' % (html.escape(p[key]), label))
             parts.append(
-                '<li class="pub">%s, <span class="title">%s</span>, %s %s</li>'
+                '<li class="pub">%s, <strong class="title">%s</strong>, %s %s</li>'
                 % (", ".join(p["authors"]), p["title"], p["venue"], " ".join(links))
             )
             n -= 1
         parts.append("</ol>")
-    parts.append("</section>")
     return "\n".join(parts)
 
 
@@ -106,32 +128,44 @@ def talks(src):
         elif s.startswith("- ") and cur:
             cur[1].append(inline(s[2:]))
     n = sum(len(items) for _, items in groups)
-    parts = ['<section id="talks"><h2>Invited Talks and Presentations</h2>']
+    parts = [
+        "<h1>Talks</h1>",
+        "<p>Invited talks and presentations. A few recordings are on "
+        '<a href="https://www.youtube.com/watch?v=oOVcCC-t3Mg&amp;list=PLjf6vHVv7AoIInHvTF2PPe7F6h5r71l0g">YouTube</a>.</p>',
+    ]
     for year, items in groups:
-        parts.append('<h3 class="year">%s</h3><ol reversed start="%d">' % (year, n))
+        parts.append('<h2 class="year">%s</h2><ol reversed start="%d">' % (year, n))
         parts.extend("<li>%s</li>" % it for it in items)
         parts.append("</ol>")
         n -= len(items)
-    parts.append("</section>")
     return "\n".join(parts)
 
 
+def render(template, filename, title, body):
+    nav = "<br>\n".join(
+        '<strong><a href="%s"%s>%s</a></strong>' % (f, ' class="current"' if f == filename else "", t)
+        for f, t in NAV
+    )
+    full_title = "Kamal Choudhary" if filename == "index.html" else "%s | Kamal Choudhary" % title
+    page = template.replace("{{NAV}}", nav).replace("{{BODY}}", body).replace("{{TITLE}}", full_title)
+    (OUT / filename).write_text(page, encoding="utf-8")
+
+
 def main():
-    cv = (ROOT / "content" / "cv.md").read_text(encoding="utf-8")
-    pubs = json.loads((ROOT / "data" / "publications.json").read_text(encoding="utf-8"))
-    tk = (ROOT / "content" / "talks.md").read_text(encoding="utf-8")
-    sections = markdown(cv) + publications(pubs) + talks(tk)
-    nav = re.findall(r'<section id="([^"]+)"><h2>(.*?)</h2>', sections)
-    nav_html = " ".join('<a href="#%s">%s</a>' % (i, re.sub("<[^>]+>", "", t)) for i, t in nav)
-    page = (ROOT / "template.html").read_text(encoding="utf-8")
-    page = page.replace("{{NAV}}", nav_html).replace("{{BODY}}", sections)
+    template = (ROOT / "template.html").read_text(encoding="utf-8")
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    (OUT / "index.html").write_text(page, encoding="utf-8")
+    for name in ("index", "bio_and_cv", "teaching", "code"):
+        meta, src = front_matter((ROOT / "content" / ("%s.md" % name)).read_text(encoding="utf-8"))
+        render(template, name + ".html", meta.get("title", name), markdown(src))
+    pubs = json.loads((ROOT / "data" / "publications.json").read_text(encoding="utf-8"))
+    render(template, "publications.html", "Publications", publications(pubs))
+    render(template, "talks.html", "Talks", talks((ROOT / "content" / "talks.md").read_text(encoding="utf-8")))
     shutil.copy(ROOT / "style.css", OUT / "style.css")
+    shutil.copytree(ROOT / "assets", OUT / "assets")
     (OUT / ".nojekyll").write_text("")
-    print("Built %s (%d publications)" % (OUT / "index.html", len(pubs)))
+    print("Built %d pages into %s (%d publications)" % (len(NAV), OUT, len(pubs)))
 
 
 if __name__ == "__main__":

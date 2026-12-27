@@ -1,0 +1,32 @@
+---
+title: Code
+---
+# Code
+
+Open-source software I develop and maintain, mostly under the [AtomGPT Lab](https://github.com/atomgptlab) organization.
+
+<table class="code"><tr><th>Project</th><th>Description</th><th>Links</th></tr>
+<tr><td><a href="https://github.com/AtomGPTLab/chatgpt_material_explorer">atomgptlab/chatgpt_material_explorer</a></td><td>ChatGPT based Material Science Assistant for materials data and simulations.</td><td><a href="https://github.com/AtomGPTLab/chatgpt_material_explorer/blob/main/README.md">docs</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/jarvis-tools">atomgptlab/jarvis-tools</a></td><td>JARVIS-Tools: An open-source software package for data-driven atomistic materials design</td><td><a href="https://pages.nist.gov/jarvis/">docs</a> · <a href="https://anaconda.org/conda-forge/jarvis-tools">conda</a> · <a href="https://pypi.org/project/jarvis-tools/">PyPI</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/alignn">atomgptlab/alignn</a></td><td>ALIGNN: Atomistic Line Graph Neural Network and force-field</td><td><a href="https://github.com/usnistgov/alignn/blob/main/README.md">docs</a> · <a href="https://anaconda.org/conda-forge/alignn">conda</a> · <a href="https://pypi.org/project/alignn/">PyPI</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/jarvis_leaderboard">atomgptlab/jarvis_leaderboard</a></td><td>JARVIS-Leaderboard: Explore State-of-the-Art Materials Design Methods and Reproducible Benchmarks</td><td><a href="https://pages.nist.gov/jarvis_leaderboard/guide/">docs</a> · <a href="https://anaconda.org/conda-forge/jarvis-leaderboard">conda</a> · <a href="https://pypi.org/project/jarvis-leaderboard/">PyPI</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/atomgpt">atomgptlab/atomgpt</a></td><td>AtomGPT: Atomistic Generative Pretrained Transformer for Forward and Inverse Materials Design</td><td><a href="https://github.com/usnistgov/atomgpt/blob/main/README.md">docs</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/chemnlp">atomgptlab/chemnlp</a></td><td>ChemNLP: A Natural Language Processing based Library for Materials Chemistry Text Data</td><td><a href="https://github.com/usnistgov/chemnlp/blob/main/README.md">docs</a> · <a href="https://anaconda.org/conda-forge/chemnlp">conda</a> · <a href="https://pypi.org/project/chemnlp/">PyPI</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/atomvision">atomgptlab/atomvision</a></td><td>AtomVision: Deep learning framework for atomistic image data</td><td><a href="https://github.com/usnistgov/atomvision/blob/master/README.md">docs</a> · <a href="https://pypi.org/project/atomvision/">PyPI</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/atomqc">atomgptlab/atomqc</a></td><td>AtomQC: Atomistic Calculations on Quantum Computers</td><td><a href="https://github.com/usnistgov/atomqc/blob/master/README.md">docs</a> · <a href="https://pypi.org/project/atomqc/">PyPI</a></td></tr>
+<tr><td><a href="https://github.com/JARVIS-Materials-Design/jarvis-tools-notebooks">JARVIS-Materials-Design/jarvis-tools-notebooks</a></td><td>A Google-Colab Notebook Collection for Materials Design</td><td><a href="https://github.com/JARVIS-Materials-Design/jarvis-tools-notebooks/blob/master/README.md">docs</a></td></tr>
+<tr><td><a href="https://github.com/deepmaterials/dlmatreview/">deepmaterials/dlmatreview</a></td><td>Repository for links to software packages and databases used in deep-learning applications for materials science</td><td><a href="https://github.com/deepmaterials/dlmatreview/blob/main/README.md">docs</a></td></tr>
+<tr><td><a href="https://github.com/deepmaterials/slmat/">deepmaterials/slmat</a></td><td>ServerLess Materials Design Toolkit</td><td><a href="https://github.com/deepmaterials/slmat/blob/main/README.md">docs</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/tb3py">atomgptlab/tb3py</a></td><td>TB3Py: Two- and three-body tight-binding calculations for materials</td><td><a href="https://github.com/usnistgov/tb3py/blob/master/README.md">docs</a> · <a href="https://anaconda.org/conda-forge/tb3py">conda</a> · <a href="https://pypi.org/project/tb3py/">PyPI</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/intermat">atomgptlab/intermat</a></td><td>InterMat: Interface materials design toolkit</td><td><a href="https://github.com/usnistgov/intermat/blob/main/README.md">docs</a> · <a href="https://anaconda.org/conda-forge/intermat">conda</a> · <a href="https://pypi.org/project/intermat/">PyPI</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/defectmat">atomgptlab/defectmat</a></td><td>DefectMat: Defect materials design toolkit</td><td><a href="https://github.com/usnistgov/defectmat/blob/main/README.md">docs</a></td></tr>
+<tr><td><a href="https://github.com/usnistgov/chipsff">atomgptlab/chipsff</a></td><td>Evaluation of universal machine learning force-fields</td><td><a href="https://github.com/usnistgov/chipsff/blob/main/README.md">docs</a> · <a href="https://pypi.org/project/chipsff/">PyPI</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/benchqc">atomgptlab/benchqc</a></td><td>A Benchmarking Toolkit for Quantum Computation</td><td><a href="https://github.com/usnistgov/benchqc/blob/main/README.md">docs</a></td></tr>
+<tr><td><a href="https://github.com/atomgptlab/catalysismat">atomgptlab/catalysismat</a></td><td>Examining Generalizability of AI Models for Catalysis</td><td><a href="https://github.com/usnistgov/catalysismat/blob/main/README.md">docs</a></td></tr>
+<tr><td><a href="https://github.com/SciVedanta/SciVedanta.github.io">SciVedanta</a></td><td>A collection of YouTube videos on Vedanta philosophy</td><td><a href="https://scivedanta.github.io/">docs</a></td></tr>
+<tr><td><a href="https://github.com/eesociety/eesociety.github.io">eesociety</a></td><td>Encouraging Excellence Society</td><td><a href="https://eesociety.github.io/">docs</a></td></tr>
+</table>
+
+## Google Scholar pages
+
+[Kamal Choudhary](https://scholar.google.com/citations?user=klhV2BIAAAAJ&hl=en) · [JARVIS](https://scholar.google.com/citations?user=3w6ej94AAAAJ) · [ALIGNN](https://scholar.google.com/citations?user=9Q-tNnwAAAAJ) · [SuperconDB](https://scholar.google.com/citations?hl=en&user=WdEXzu4AAAAJ) · [AtomGPT](https://scholar.google.com/citations?user=YVP36YgAAAAJ) · [DMS200](https://scholar.google.com/citations?user=yMWlKyAAAAAJ) · [DeepMaterials LLC](https://scholar.google.com/citations?user=3nFUpxwAAAAJ&hl=en)

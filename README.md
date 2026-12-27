@@ -2,7 +2,7 @@
 
 **Kamal Choudhary, Ph.D.** is an Assistant Professor at [Johns Hopkins University](https://engineering.jhu.edu/materials/faculty/kamal-choudhary/), jointly appointed in **Materials Science & Engineering** and **Electrical & Computer Engineering**, and affiliated with the Data Science and AI Institute and the Ralph O'Connor Sustainable Energy Institute. He leads the [AtomGPT Lab](https://github.com/atomgptlab).
 
-📄 **Full CV, publications with links, and talks:** https://knc6.github.io/knc6/
+📄 **Website (bio, CV, publications with links, talks):** https://knc6.github.io/knc6/
 
 #### Research
 AI-driven materials design, foundation models and agentic AI ([AtomGPT.org](https://atomgpt.org/)), quantum computing, and multiscale modeling. Before joining Johns Hopkins he spent nearly ten years at the National Institute of Standards and Technology (NIST), where he built the [JARVIS infrastructure](https://jarvis.nist.gov/) for data-driven materials design.
@@ -39,7 +39,7 @@ AI-driven materials design, foundation models and agentic AI ([AtomGPT.org](http
 - **K. Choudhary**, B DeCost, C Chen, A Jain, F Tavazza, R Cohn, CW Park, A Choudhary, A Agrawal, SJL Billinge, E Holm, SP Ong, C Wolverton, **Recent advances and applications of deep learning methods in materials science**, *npj Computational Materials* 8 (1), 59 (2022). [Journal](https://doi.org/10.1038/s41524-022-00734-6) [arXiv](https://arxiv.org/abs/2110.14820)
 - **K. Choudhary**, KF Garrity, ACE Reid, B DeCost, AJ Biacchi, AR Hight Walker, Z Trautt, J Hattrick-Simpers, AG Kusne, A Centrone, A Davydov, J Jiang, R Pachter, G Cheon, E Reed, A Agrawal, X Qian, V Sharma, H Zhuang, SV Kalinin, BG Sumpter, G Pilania, P Acar, S Mandal, K Haule, D Vanderbilt, K Rabe, F Tavazza, **The joint automated repository for various integrated simulations (JARVIS) for data-driven materials design**, *npj Computational Materials* 6 (1), 173 (2020). [Journal](https://doi.org/10.1038/s41524-020-00440-1) [arXiv](https://arxiv.org/abs/2007.01831)
 
-[All publications →](https://knc6.github.io/knc6/#publications)
+[All publications →](https://knc6.github.io/knc6/publications.html)
 
 ## Contributions to projects:
 
