@@ -60,8 +60,29 @@ def markdown(src):
             out.append("<p>%s</p>" % "<br>\n".join(inline(p) for p in para))
             para = []
 
+    block = None
     for line in src.splitlines():
         s = line.strip()
+        if s.startswith(":::"):
+            flush()
+            if block is None:
+                block = s[3:].strip()
+                out.append('<div class="%s">' % block)
+            else:
+                block = None
+                out.append("</div>")
+            continue
+        if block == "timeline":
+            date, title, *rest = [x.strip() for x in s.split("|")] + [""]
+            out.append(
+                '<div class="tl-item"><div class="tl-date">%s</div><div class="tl-body">'
+                "<strong>%s</strong><br><span>%s</span></div></div>" % (date, inline(title), inline(rest[0]))
+            )
+            continue
+        if block == "course":
+            title, _, meta = s.partition("|")
+            out.append('<h3 class="course-title">%s</h3><p class="course-meta">%s</p>' % (inline(title.strip()), inline(meta.strip())))
+            continue
         if s.startswith("- "):
             flush()
             if not in_list:
@@ -94,7 +115,6 @@ def publications(pubs):
     years = sorted({p["year"] for p in pubs}, reverse=True)
     n = len(pubs)
     parts = [
-        "<h1>Publications</h1>",
         '<p><strong>K. Choudhary</strong> in bold; <u>underlined</u> authors are students in my group '
         "(† Ph.D. student, ‡ undergraduate researcher). Full list on "
         '<a href="https://scholar.google.com/citations?user=klhV2BIAAAAJ&amp;hl=en">Google Scholar</a>.</p>',
@@ -102,7 +122,7 @@ def publications(pubs):
     ]
     for y in years:
         items = [p for p in pubs if p["year"] == y]
-        parts.append('<h2 class="year">%d</h2><ol reversed start="%d">' % (y, n))
+        parts.append('<div class="yearblock"><div class="yearlabel">%d</div><ol reversed start="%d">' % (y, n))
         for p in items:
             links = []
             for key, label in (("doi", "Journal"), ("arxiv", "arXiv"), ("chemrxiv", "ChemRxiv")):
@@ -113,7 +133,7 @@ def publications(pubs):
                 % (", ".join(p["authors"]), p["title"], p["venue"], " ".join(links))
             )
             n -= 1
-        parts.append("</ol>")
+        parts.append("</ol></div>")
     return "\n".join(parts)
 
 
@@ -129,24 +149,25 @@ def talks(src):
             cur[1].append(inline(s[2:]))
     n = sum(len(items) for _, items in groups)
     parts = [
-        "<h1>Talks</h1>",
         "<p>Invited talks and presentations. A few recordings are on "
         '<a href="https://www.youtube.com/watch?v=oOVcCC-t3Mg&amp;list=PLjf6vHVv7AoIInHvTF2PPe7F6h5r71l0g">YouTube</a>.</p>',
     ]
     for year, items in groups:
-        parts.append('<h2 class="year">%s</h2><ol reversed start="%d">' % (year, n))
+        parts.append('<div class="yearblock"><div class="yearlabel">%s</div><ol reversed start="%d">' % (year, n))
         parts.extend("<li>%s</li>" % it for it in items)
-        parts.append("</ol>")
+        parts.append("</ol></div>")
         n -= len(items)
     return "\n".join(parts)
 
 
 def render(template, filename, title, body):
-    nav = "<br>\n".join(
-        '<strong><a href="%s"%s>%s</a></strong>' % (f, ' class="current"' if f == filename else "", t)
+    nav = "\n".join(
+        '<a href="%s"%s>%s</a>' % (f, ' class="current"' if f == filename else "", t)
         for f, t in NAV
     )
     full_title = "Kamal Choudhary" if filename == "index.html" else "%s | Kamal Choudhary" % title
+    if filename != "index.html":
+        body = '<h1 class="page-title">%s</h1>\n' % title + re.sub(r"^<h1>[^<]*</h1>\n?", "", body)
     page = template.replace("{{NAV}}", nav).replace("{{BODY}}", body).replace("{{TITLE}}", full_title)
     (OUT / filename).write_text(page, encoding="utf-8")
 

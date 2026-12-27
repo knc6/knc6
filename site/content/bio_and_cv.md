@@ -7,39 +7,24 @@ Kamal Choudhary is an Assistant Professor at Johns Hopkins University in Materia
 
 From 2015 to 2025 he was at the National Institute of Standards and Technology (NIST), first as a postdoctoral fellow and then as a staff scientist, where he created the JARVIS infrastructure, used by more than 200,000 researchers worldwide, along with widely used AI tools such as ALIGNN, AtomGPT, and DiffractGPT. At Johns Hopkins his group builds AtomGPT.org, foundation models and agentic AI systems for materials, and quantum algorithms for materials simulation. He was elected a Fellow of the American Physical Society in 2025. He received his Ph.D. in Materials Science and Engineering from the University of Florida.
 
-## Education
-
-Ph.D. in Materials Science and Engineering, **University of Florida** (2015)
-M.S. in Materials Science and Engineering, **University of Florida** (2013)
-B.Tech. in Ceramic Technology, **Government College of Engineering and Ceramic Technology, Kolkata** (2011)
-
 ## Academic Positions
 
-### Assistant Professor
-*Materials Science & Engineering; Electrical & Computer Engineering*
-*Data Science and AI Institute; Ralph O'Connor Sustainable Energy Institute*
-*Johns Hopkins University*
-**(July 2025 – present)**
+::: timeline
+2025 – present | Assistant Professor | Johns Hopkins University · Materials Science & Engineering; Electrical & Computer Engineering; Data Science and AI Institute; Ralph O'Connor Sustainable Energy Institute
+2022 – 2025 | Staff Scientist | National Institute of Standards and Technology (NIST), Gaithersburg, MD · AI and high-throughput computation for materials design; JARVIS infrastructure
+2015 – 2022 | Postdoctoral Fellow | National Institute of Standards and Technology (NIST), Gaithersburg, MD
+2011 – 2015 | Graduate Research Assistant | University of Florida · Advisor: Prof. Susan B. Sinnott
+2010 | Research Intern | Max Planck Institute for the Physics of Complex Systems, Dresden, Germany · Advisor: Prof. Sergei Flach
+2010 | Research Intern | Central Glass and Ceramic Research Institute, Kolkata, India · Advisors: Profs. Asis Banerjee and Arjun Dey
+:::
 
-### Staff Scientist
-*Materials Measurement Laboratory*
-*National Institute of Standards and Technology, Gaithersburg, MD*
-**(July 2022 – June 2025)**
+## Education
 
-### Postdoctoral Fellow
-*National Institute of Standards and Technology, Gaithersburg, MD*
-**(December 2015 – June 2022)**
-
-### Graduate Research Assistant
-*Materials Science & Engineering, University of Florida (Advisor: Prof. Susan B. Sinnott)*
-**(August 2011 – August 2015)**
-
-### Research Intern
-*Max Planck Institute for the Physics of Complex Systems, Dresden, Germany (Advisor: Prof. Sergei Flach)*
-**(2010)**
-
-*Central Glass and Ceramic Research Institute, Kolkata, India (Advisors: Profs. Asis Banerjee and Arjun Dey)*
-**(2010)**
+::: timeline
+2015 | Ph.D., Materials Science and Engineering | University of Florida · Thesis: *Computational Design of Surfaces, Nanostructures and Optoelectronic Materials*
+2013 | M.S., Materials Science and Engineering | University of Florida
+2011 | B.Tech., Ceramic Technology | Government College of Engineering and Ceramic Technology, Kolkata, India
+:::
 
 ## Awards and Honors
 

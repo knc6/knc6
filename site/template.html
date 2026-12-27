@@ -8,21 +8,24 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrapper">
-  <header>
-    <h1><a href="index.html">Kamal Choudhary</a></h1>
-    <img class="photo" src="assets/kamal_choudhary.jpg" alt="Kamal Choudhary">
-    <p class="role">Assistant Professor<br>Johns Hopkins University</p>
-    <p class="nav">
+<header class="banner">
+  <div class="inner">
+    <a class="name" href="index.html">Kamal Choudhary<span>, Ph.D.</span></a>
+    <p class="affil">Assistant Professor · Johns Hopkins University</p>
+    <nav>
 {{NAV}}
-    </p>
-    <p class="view"><a href="https://github.com/knc6">View My GitHub Profile</a></p>
-    <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kamal_Choudhary_NIST_photo.jpg">Lvang2010s</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</p>
-  </header>
-  <section>
+    </nav>
+  </div>
+</header>
+<main class="inner">
 {{BODY}}
-  </section>
-</div>
+</main>
+<footer>
+  <div class="inner">
+    <span>© Kamal Choudhary · <a href="mailto:kchoudh2@jhu.edu">kchoudh2@jhu.edu</a></span>
+    <span><a href="https://github.com/knc6">GitHub</a> · <a href="https://github.com/atomgptlab">AtomGPT Lab</a> · <a href="https://jarvis.nist.gov/">JARVIS</a> · <a href="https://atomgpt.org/">AtomGPT.org</a></span>
+  </div>
+</footer>
 <script>
 const q = document.getElementById('q');
 if (q) q.addEventListener('input', () => {
@@ -30,10 +33,9 @@ if (q) q.addEventListener('input', () => {
   document.querySelectorAll('li.pub').forEach(li => {
     li.style.display = li.textContent.toLowerCase().includes(t) ? '' : 'none';
   });
-  document.querySelectorAll('section ol').forEach(ol => {
-    const any = [...ol.children].some(li => li.style.display !== 'none');
-    ol.style.display = any ? '' : 'none';
-    ol.previousElementSibling.style.display = any ? '' : 'none';
+  document.querySelectorAll('.yearblock').forEach(b => {
+    const any = [...b.querySelectorAll('li.pub')].some(li => li.style.display !== 'none');
+    b.style.display = any ? '' : 'none';
   });
 });
 </script>
