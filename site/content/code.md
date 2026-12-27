@@ -3,7 +3,7 @@ title: Code
 ---
 # Code
 
-Open-source software I develop and maintain, mostly under the [AtomGPT Lab](https://github.com/atomgptlab) organization.
+Open-source software I develop and maintain, mostly under the [AtomGPTLab](https://github.com/atomgptlab) organization.
 
 <table class="code"><tr><th>Project</th><th>Description</th><th>Links</th></tr>
 <tr><td><a href="https://github.com/AtomGPTLab/chatgpt_material_explorer">atomgptlab/chatgpt_material_explorer</a></td><td>ChatGPT based Material Science Assistant for materials data and simulations.</td><td><a href="https://github.com/AtomGPTLab/chatgpt_material_explorer/blob/main/README.md">docs</a></td></tr>

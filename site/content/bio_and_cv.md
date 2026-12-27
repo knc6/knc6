@@ -60,5 +60,5 @@ From 2015 to 2025 he was at the National Institute of Standards and Technology (
 
 ## Science Communication
 
-- AtomGPT Lab YouTube series: [youtube.com/@dr_k_choudhary](https://youtube.com/@dr_k_choudhary)
+- AtomGPTLab YouTube series: [youtube.com/@dr_k_choudhary](https://youtube.com/@dr_k_choudhary)
 - "100 Apps in 100 Days": a daily materials-AI app series on LinkedIn and X
