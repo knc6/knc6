@@ -20,7 +20,7 @@ title: Home
 ## Highlights
 
 - Fellow of the American Physical Society (2025)
-- [NIST-JARVIS](https://jarvis.nist.gov/): open datasets downloaded ~3 million times ([Figshare](https://figshare.com/authors/Kamal_Choudhary/4445539))
+- [NIST-JARVIS](https://jarvis.nist.gov/): open datasets downloaded 5 million+ times ([Figshare](https://figshare.com/authors/Kamal_Choudhary/4445539))
 - [AtomGPT.org](https://atomgpt.org/) and [ChatGPT Material Explorer](https://chatgpt.com/g/g-67420c4cc6f48191a8876b173c93d62a-material-explorer-1-0): ~10,000 users
 - Developer of ALIGNN, AtomGPT, DiffractGPT, MicroscopyGPT, SlaKoNet, and AGAPI ([code](code.html))
 - 50+ invited talks ([talks](talks.html))

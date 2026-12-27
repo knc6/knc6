@@ -8,7 +8,7 @@
 AI-driven materials design, foundation models and agentic AI ([AtomGPT.org](https://atomgpt.org/)), quantum computing, and multiscale modeling. Before joining Johns Hopkins he spent nearly ten years at the National Institute of Standards and Technology (NIST), where he built the [JARVIS infrastructure](https://jarvis.nist.gov/) for data-driven materials design.
 
 - 150+ peer-reviewed publications, ~12,000 citations, h-index 50 ([Google Scholar](https://scholar.google.com/citations?user=klhV2BIAAAAJ&hl=en))
-- [NIST-JARVIS](https://jarvis.nist.gov/): 200,000+ users worldwide; open datasets downloaded ~3 million times
+- [NIST-JARVIS](https://jarvis.nist.gov/): 200,000+ users worldwide; open datasets downloaded 5 million+ times
 - [AtomGPT.org](https://atomgpt.org/) and [ChatGPT Material Explorer](https://chatgpt.com/g/g-67420c4cc6f48191a8876b173c93d62a-material-explorer-1-0): ~10,000 users
 - 15+ open-source AI/ML packages (ALIGNN, AtomGPT, DiffractGPT, MicroscopyGPT, SlaKoNet, AGAPI, InterMat, JARVIS-Tools, JARVIS-Leaderboard, ...)
 - 50+ invited talks
