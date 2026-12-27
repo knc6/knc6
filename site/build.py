@@ -170,6 +170,25 @@ def render(template, filename, title, body):
     (OUT / filename).write_text(page, encoding="utf-8")
 
 
+PDF_NAME = "KamalChoudhary-CV.pdf"
+
+
+def print_cv(pubs):
+    """One long print-friendly page with the whole CV; CI converts it to PDF."""
+    parts = []
+    for name in ("bio_and_cv", "teaching"):
+        _, src = front_matter((ROOT / "content" / ("%s.md" % name)).read_text(encoding="utf-8"))
+        body = markdown(src)
+        body = re.sub(r"<h1>([^<]*)</h1>", lambda m: "" if m.group(1) == "Bio and CV" else "<h2>%s</h2>" % m.group(1), body)
+        parts.append(body)
+    pub = publications(pubs)
+    pub = re.sub(r"<p>Full list on.*?</p>\n|<input[^>]*>\n?", "", pub)
+    parts.append("<h2>Publications</h2>" + pub)
+    parts.append("<h2>Invited Talks and Presentations</h2>" + talks((ROOT / "content" / "talks.md").read_text(encoding="utf-8")).split("</p>", 1)[1])
+    page = (ROOT / "print.html").read_text(encoding="utf-8").replace("{{BODY}}", "\n".join(parts))
+    (OUT / "cv_print.html").write_text(page, encoding="utf-8")
+
+
 def main():
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     if OUT.exists():
@@ -181,7 +200,9 @@ def main():
     pubs = json.loads((ROOT / "data" / "publications.json").read_text(encoding="utf-8"))
     render(template, "publications.html", "Publications", publications(pubs))
     render(template, "talks.html", "Talks", talks((ROOT / "content" / "talks.md").read_text(encoding="utf-8")))
+    print_cv(pubs)
     shutil.copy(ROOT / "style.css", OUT / "style.css")
+    shutil.copy(ROOT / "print.css", OUT / "print.css")
     shutil.copytree(ROOT / "assets", OUT / "assets")
     (OUT / ".nojekyll").write_text("")
     print("Built %d pages into %s (%d publications)" % (len(NAV), OUT, len(pubs)))

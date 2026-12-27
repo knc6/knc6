@@ -25,6 +25,11 @@ jobs:
           python-version: "3.12"
       - name: Build site
         run: python site/build.py
+      - name: Render CV PDF
+        run: |
+          google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
+            --print-to-pdf="$PWD/_site/KamalChoudhary-CV.pdf" "file://$PWD/_site/cv_print.html"
+          test -s _site/KamalChoudhary-CV.pdf
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

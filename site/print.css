@@ -1,0 +1,22 @@
+@page { size: Letter; margin: 0.7in 0.75in; }
+body { font: 10.5pt/1.4 Georgia, "Times New Roman", serif; color: #111; margin: 0; }
+a { color: #002d72; text-decoration: none; }
+header { text-align: center; border-bottom: 2px solid #002d72; padding-bottom: 8px; margin-bottom: 6px; }
+header h1 { font-size: 22pt; margin: 0 0 4px; color: #002d72; }
+header p { margin: 0; font-size: 9.5pt; }
+h2 { font-size: 13pt; color: #002d72; border-bottom: 1px solid #9db6d8; margin: 16px 0 6px; padding-bottom: 2px; break-after: avoid; }
+h3 { font-size: 11pt; margin: 8px 0 2px; break-after: avoid; }
+p { margin: 0 0 6px; }
+ul { margin: 0 0 6px; padding-left: 18px; }
+li { margin: 2px 0; }
+.tl-item { display: grid; grid-template-columns: 1.3in 1fr; gap: 8px; margin: 0 0 5px; break-inside: avoid; }
+.tl-date { font-weight: bold; }
+.course-title { margin-top: 8px; }
+.course-meta { font-style: italic; }
+.yearblock { break-inside: auto; }
+.yearlabel { font-weight: bold; font-size: 11pt; margin: 8px 0 3px; color: #002d72; break-after: avoid; }
+.yearlabel small { font-weight: normal; color: #555; }
+.yearblock ol { margin: 0; padding-left: 34px; }
+.yearblock li { margin: 0 0 4px; break-inside: avoid; }
+.tag { font-size: 8pt; font-family: Arial, sans-serif; color: #1d5fa8; margin-left: 3px; }
+.tag::before { content: "["; } .tag::after { content: "]"; }
