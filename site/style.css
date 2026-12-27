@@ -90,3 +90,4 @@ footer .inner { display: flex; justify-content: space-between; flex-wrap: wrap; 
   .banner .name { font-size: 28px; }
 }
 .yearlabel small { font: 600 16px/1.2 "Source Sans 3", "Segoe UI", Arial, sans-serif; color: var(--muted); }
+footer .credit { flex-basis: 100%; font-size: 12px; color: #9aa3ae; } footer .credit a { color: #9aa3ae; }

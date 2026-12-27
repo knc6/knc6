@@ -8,7 +8,7 @@ title: Home
 <p>Before joining Johns Hopkins, I spent nearly ten years at the National Institute of Standards and Technology (NIST), where I built the <a href="https://jarvis.nist.gov/">JARVIS infrastructure</a> for data-driven materials design. Today I develop <a href="https://atomgpt.org/">AtomGPT.org</a>, an open platform of AI models and agents for materials science.</p>
 <p class="buttons"><a href="https://scholar.google.com/citations?user=klhV2BIAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0001-9737-8074">ORCID</a><a href="https://github.com/knc6">GitHub</a><a href="https://www.linkedin.com/in/kamal-choudhary-21102818/">LinkedIn</a><a href="https://twitter.com/dr_k_choudhary">X</a><a href="https://www.youtube.com/@dr_k_choudhary">YouTube</a></p>
 </div>
-<figure class="hero-photo"><img src="assets/kamal_choudhary.jpg" alt="Kamal Choudhary"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Kamal_Choudhary_NIST_photo.jpg">Photo</a>: Lvang2010s, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
+<figure class="hero-photo"><img src="assets/kamal_choudhary.jpg" alt="Kamal Choudhary"></figure>
 </div>
 <div class="stats">
 <div><b>150+</b><span>peer-reviewed publications</span></div>
