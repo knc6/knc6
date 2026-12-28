@@ -822,7 +822,8 @@
   ],
   "title": "AtomGPT: Atomistic Generative Pretrained Transformer for Forward and Inverse Materials Design",
   "venue": "<i>J. Phys. Chem. Lett.</i> <b>15</b> (27), 6909-6917 (2024).",
-  "doi": "https://doi.org/10.1021/acs.jpclett.4c01126"
+  "doi": "https://doi.org/10.1021/acs.jpclett.4c01126",
+  "pdf": "https://knc6.github.io/knc6/papers/110-AtomGPT.pdf"
  },
  {
   "year": 2024,
@@ -1088,7 +1089,8 @@
   "title": "AtomVision: A machine vision library for atomistic images",
   "venue": "<i>J. Chem. Inf. Model.</i> <b>63</b> (6), 1708-1722 (2023).",
   "doi": "https://doi.org/10.1021/acs.jcim.2c01533",
-  "arxiv": "https://arxiv.org/abs/2212.02586"
+  "arxiv": "https://arxiv.org/abs/2212.02586",
+  "pdf": "https://knc6.github.io/knc6/papers/97-AtomVision.pdf"
  },
  {
   "year": 2023,
@@ -1371,7 +1373,8 @@
   ],
   "title": "Systematic DFT+U and quantum Monte Carlo benchmark of magnetic two-dimensional (2D) CrX<sub>3</sub> (X = I, Br, Cl, F)",
   "venue": "<i>J. Phys. Chem. C</i> <b>127</b> (2) (2023).",
-  "doi": "https://doi.org/10.1021/acs.jpcc.2c06733"
+  "doi": "https://doi.org/10.1021/acs.jpcc.2c06733",
+  "pdf": "https://knc6.github.io/knc6/papers/80-Systematic-DFT-U-and-quantum-Monte.pdf"
  },
  {
   "year": 2022,
@@ -1421,7 +1424,8 @@
   "title": "Graph neural network predictions of metal organic framework CO<sub>2</sub> adsorption properties",
   "venue": "<i>Computational Materials Science</i> <b>210</b>, 111388 (2022).",
   "doi": "https://doi.org/10.1016/j.commatsci.2022.111388",
-  "arxiv": "https://arxiv.org/abs/2112.10231"
+  "arxiv": "https://arxiv.org/abs/2112.10231",
+  "pdf": "https://knc6.github.io/knc6/papers/77-CO2.pdf"
  },
  {
   "year": 2022,
@@ -1545,7 +1549,8 @@
   "title": "Quantum computation for predicting electron and phonon properties of solids",
   "venue": "<i>J. Phys.: Condens. Matter</i> <b>33</b> (38), 385501 (2021).",
   "doi": "https://doi.org/10.1088/1361-648x/ac1154",
-  "arxiv": "https://arxiv.org/abs/2102.11452"
+  "arxiv": "https://arxiv.org/abs/2102.11452",
+  "pdf": "https://knc6.github.io/knc6/papers/68-AtomQC.pdf"
  },
  {
   "year": 2021,
@@ -1556,7 +1561,8 @@
   "title": "Predicting anomalous quantum confinement effect in van der Waals materials",
   "venue": "<i>Physical Review Materials</i> <b>5</b> (5), 054602 (2021).",
   "doi": "https://doi.org/10.1103/physrevmaterials.5.054602",
-  "arxiv": "https://arxiv.org/abs/2011.10139"
+  "arxiv": "https://arxiv.org/abs/2011.10139",
+  "pdf": "https://knc6.github.io/knc6/papers/67-AQCE.pdf"
  },
  {
   "year": 2021,
@@ -1766,7 +1772,8 @@
   "title": "Data-driven discovery of 3D and 2D thermoelectric materials",
   "venue": "<i>J. Phys.: Condens. Matter</i> <b>32</b> (47), 475501 (2020).",
   "doi": "https://doi.org/10.1088/1361-648x/aba06b",
-  "arxiv": "https://arxiv.org/abs/1906.06024"
+  "arxiv": "https://arxiv.org/abs/1906.06024",
+  "pdf": "https://knc6.github.io/knc6/papers/57-TE.pdf"
  },
  {
   "year": 2020,
@@ -1850,7 +1857,8 @@
   "title": "Convergence and machine learning predictions of Monkhorst-Pack k-points and plane-wave cut-off in high-throughput DFT calculations",
   "venue": "<i>Computational Materials Science</i> <b>161</b>, 300-308 (2019).",
   "doi": "https://doi.org/10.1016/j.commatsci.2019.02.006",
-  "arxiv": "https://arxiv.org/abs/1809.01753"
+  "arxiv": "https://arxiv.org/abs/1809.01753",
+  "pdf": "https://knc6.github.io/knc6/papers/51-Converg.pdf"
  },
  {
   "year": 2019,
@@ -1946,7 +1954,8 @@
   "title": "High-throughput assessment of vacancy formation and surface energies of materials using classical force-fields",
   "venue": "<i>J. Phys.: Condens. Matter</i> <b>30</b> (39), 395901 (2018).",
   "doi": "https://doi.org/10.1088/1361-648x/aadaff",
-  "arxiv": "https://arxiv.org/abs/1804.01024"
+  "arxiv": "https://arxiv.org/abs/1804.01024",
+  "pdf": "https://knc6.github.io/knc6/papers/45-VacFF.pdf"
  },
  {
   "year": 2018,
@@ -1958,7 +1967,8 @@
   "title": "Machine learning with force-field-inspired descriptors for materials: Fast screening and mapping energy landscape",
   "venue": "<i>Physical Review Materials</i> <b>2</b> (8), 083801 (2018).",
   "doi": "https://doi.org/10.1103/physrevmaterials.2.083801",
-  "arxiv": "https://arxiv.org/abs/1805.07325"
+  "arxiv": "https://arxiv.org/abs/1805.07325",
+  "pdf": "https://knc6.github.io/knc6/papers/44-CFID.pdf"
  },
  {
   "year": 2018,
