@@ -149,7 +149,8 @@
   ],
   "title": "Mesh Graph Neural Network Framework for Accelerating Finite Element Simulation for Arbitrary Geometries",
   "venue": "Submitted.",
-  "arxiv": "https://arxiv.org/abs/2606.08287"
+  "arxiv": "https://arxiv.org/abs/2606.08287",
+  "pdf": "https://knc6.github.io/knc6/papers/148-Mesh-Graph-Neural-Network-Framework-arXiv.pdf"
  },
  {
   "year": 2026,
@@ -253,7 +254,8 @@
   "title": "Effect of Exchange-Correlation Functionals on Schottky Barriers at Si/Metal Interfaces",
   "venue": "<i>J. Phys. Chem. C</i> <b>130</b> (24) (2026).",
   "doi": "https://doi.org/10.1021/acs.jpcc.6c01668",
-  "arxiv": "https://arxiv.org/abs/2603.06725"
+  "arxiv": "https://arxiv.org/abs/2603.06725",
+  "pdf": "https://knc6.github.io/knc6/papers/144-Effect-of-Exchange-Correlation-Functionals-on-arXi.pdf"
  },
  {
   "year": 2026,
@@ -300,7 +302,8 @@
   "title": "AI-ready design of realistic 2D materials and interfaces with Mat3ra-2D",
   "venue": "<i>Scientific Reports</i> (2026).",
   "doi": "https://doi.org/10.1038/s41598-026-72825-z",
-  "arxiv": "https://arxiv.org/abs/2603.27886"
+  "arxiv": "https://arxiv.org/abs/2603.27886",
+  "pdf": "https://knc6.github.io/knc6/papers/141-AI-ready-design-of-realistic-2D-arXiv.pdf"
  },
  {
   "year": 2026,
@@ -344,7 +347,8 @@
   "title": "M-code: Materials categorization via ontology, dimensionality and evolution",
   "venue": "<i>Computational Materials Science</i> <b>273</b>, 114901 (2026).",
   "doi": "https://doi.org/10.1016/j.commatsci.2026.114901",
-  "arxiv": "https://arxiv.org/abs/2602.14384"
+  "arxiv": "https://arxiv.org/abs/2602.14384",
+  "pdf": "https://knc6.github.io/knc6/papers/138-M-code-arXiv.pdf"
  },
  {
   "year": 2026,
@@ -355,7 +359,8 @@
   "title": "CHIPS-TB: Evaluating Tight-Binding Models For Metals, Semiconductors, and Insulators",
   "venue": "<i>J. Phys. Chem. C</i> <b>130</b> (7), 2814-2824 (2026).",
   "doi": "https://doi.org/10.1021/acs.jpcc.5c08042",
-  "arxiv": "https://arxiv.org/abs/2511.20740"
+  "arxiv": "https://arxiv.org/abs/2511.20740",
+  "pdf": "https://knc6.github.io/knc6/papers/137-CHIPS-TB-arXiv.pdf"
  },
  {
   "year": 2026,
@@ -404,7 +409,8 @@
   "title": "Machine Learning for Predicting Magnetization from X-ray Diffraction of Iron Oxide Nanoparticles Using Simple Physics-Based Data Generation",
   "venue": "<i>J. Phys. Chem. C</i> <b>130</b> (46), 16173 (2026).",
   "doi": "https://doi.org/10.1021/acs.jpcc.6c00839",
-  "arxiv": "https://arxiv.org/abs/2512.13909"
+  "arxiv": "https://arxiv.org/abs/2512.13909",
+  "pdf": "https://knc6.github.io/knc6/papers/134-Machine-Learning-for-Predicting-Magnetization-arXi.pdf"
  },
  {
   "year": 2026,
@@ -487,7 +493,8 @@
   ],
   "title": "SCALE Catalysis: A Community Framework for Evolving Knowledge",
   "venue": "arXiv:2612.21094 (2026).",
-  "arxiv": "https://arxiv.org/abs/2612.21094"
+  "arxiv": "https://arxiv.org/abs/2612.21094",
+  "pdf": "https://knc6.github.io/knc6/papers/131-SCALE-Catalysis-arXiv.pdf"
  },
  {
   "year": 2026,
@@ -520,7 +527,8 @@
   ],
   "title": "Quantum 3xplorer: AI-Native Engine for Next-Generation Quantum Materials Modeling",
   "venue": "arXiv:2610.42108 (2026).",
-  "arxiv": "https://arxiv.org/abs/2610.42108"
+  "arxiv": "https://arxiv.org/abs/2610.42108",
+  "pdf": "https://knc6.github.io/knc6/papers/129-Quantum-3xplorer-arXiv.pdf"
  },
  {
   "year": 2026,
@@ -556,7 +564,8 @@
   "title": "The JARVIS infrastructure is all you need for materials design",
   "venue": "<i>Computational Materials Science</i> <b>259</b>, 114063 (2025).",
   "doi": "https://doi.org/10.1016/j.commatsci.2025.114063",
-  "arxiv": "https://arxiv.org/abs/2503.04133"
+  "arxiv": "https://arxiv.org/abs/2503.04133",
+  "pdf": "https://knc6.github.io/knc6/papers/126-JARVIS-ALLYOUNEED.pdf"
  },
  {
   "year": 2025,
@@ -601,7 +610,8 @@
   "title": "Interpretable ensemble learning for materials property prediction with classical interatomic potentials",
   "venue": "<i>npj Computational Materials</i> <b>11</b> (1), 319 (2025).",
   "doi": "https://doi.org/10.1038/s41524-024-01468-3",
-  "arxiv": "https://arxiv.org/abs/2308.10818"
+  "arxiv": "https://arxiv.org/abs/2308.10818",
+  "pdf": "https://knc6.github.io/knc6/papers/122-Interpretable-ensemble-learning-for-materials-arXi.pdf"
  },
  {
   "year": 2025,
@@ -615,7 +625,8 @@
   "title": "Intrinsic direct air capture",
   "venue": "<i>Chemical Science</i> <b>16</b> (39), 18352-18363 (2025).",
   "doi": "https://doi.org/10.1039/d5sc06099k",
-  "arxiv": "https://arxiv.org/abs/2501.04825"
+  "arxiv": "https://arxiv.org/abs/2501.04825",
+  "pdf": "https://knc6.github.io/knc6/papers/121-Intrinsic-direct-air-capture-arXiv.pdf"
  },
  {
   "year": 2025,
@@ -639,7 +650,8 @@
   "title": "BenchQC: A benchmarking toolkit for quantum computation",
   "venue": "<i>Journal of Computational Chemistry</i> <b>46</b> (21), e70202 (2025).",
   "doi": "https://doi.org/10.1002/jcc.70202",
-  "arxiv": "https://arxiv.org/abs/2502.09595"
+  "arxiv": "https://arxiv.org/abs/2502.09595",
+  "pdf": "https://knc6.github.io/knc6/papers/119-BenchQC.pdf"
  },
  {
   "year": 2025,
@@ -652,7 +664,8 @@
   "title": "ParquetDB: A Lightweight Python Parquet-Based Database",
   "venue": "Submitted.",
   "doi": "https://doi.org/10.21105/joss.07932",
-  "arxiv": "https://arxiv.org/abs/2502.05311"
+  "arxiv": "https://arxiv.org/abs/2502.05311",
+  "pdf": "https://knc6.github.io/knc6/papers/118-ParquetDB-arXiv.pdf"
  },
  {
   "year": 2025,
@@ -740,7 +753,8 @@
   "title": "Lean CNNs for mapping electron charge density fields to material properties",
   "venue": "<i>Integrating Materials and Manufacturing Innovation</i> <b>14</b> (1), 1-13 (2025).",
   "doi": "https://doi.org/10.1007/s40192-024-00389-9",
-  "arxiv": "https://arxiv.org/abs/2505.09826"
+  "arxiv": "https://arxiv.org/abs/2505.09826",
+  "pdf": "https://knc6.github.io/knc6/papers/114-Lean-CNNs-for-mapping-electron-arXiv.pdf"
  },
  {
   "year": 2025,
@@ -779,7 +793,8 @@
   "title": "A practical guide to machine learning interatomic potentials-Status and future",
   "venue": "<i>Current Opinion in Solid State and Materials Science</i> <b>35</b>, 101214 (2025).",
   "doi": "https://doi.org/10.1016/j.cossms.2025.101214",
-  "arxiv": "https://arxiv.org/abs/2503.09814"
+  "arxiv": "https://arxiv.org/abs/2503.09814",
+  "pdf": "https://knc6.github.io/knc6/papers/113-A-practical-guide-to-machine-arXiv.pdf"
  },
  {
   "year": 2025,
@@ -813,7 +828,8 @@
   "title": "Probing out-of-distribution generalization in machine learning for materials",
   "venue": "<i>Communications Materials</i> <b>6</b> (1), 9 (2025).",
   "doi": "https://doi.org/10.1038/s43246-024-00731-w",
-  "arxiv": "https://arxiv.org/abs/2406.06489"
+  "arxiv": "https://arxiv.org/abs/2406.06489",
+  "pdf": "https://knc6.github.io/knc6/papers/111-Probing-out-of-distribution-generalization-in-mach.pdf"
  },
  {
   "year": 2024,
@@ -834,7 +850,8 @@
   "title": "InterMat: accelerating band offset prediction in semiconductor interfaces with DFT and deep learning",
   "venue": "<i>Digital Discovery</i> <b>3</b> (7), 1365-1377 (2024).",
   "doi": "https://doi.org/10.1039/d4dd00031e",
-  "arxiv": "https://arxiv.org/abs/2401.02021"
+  "arxiv": "https://arxiv.org/abs/2401.02021",
+  "pdf": "https://knc6.github.io/knc6/papers/109-InterMat-arXiv.pdf"
  },
  {
   "year": 2024,
@@ -989,7 +1006,8 @@
   "title": "Developments and applications of the OPTIMADE API for materials discovery, design, and data exchange",
   "venue": "<i>Digital Discovery</i> <b>3</b> (8), 1509-1533 (2024).",
   "doi": "https://doi.org/10.1039/d4dd00039k",
-  "arxiv": "https://arxiv.org/abs/2402.00572"
+  "arxiv": "https://arxiv.org/abs/2402.00572",
+  "pdf": "https://knc6.github.io/knc6/papers/104-Developments-and-applications-of-the-arXiv.pdf"
  },
  {
   "year": 2024,
@@ -1013,7 +1031,8 @@
   "title": "Data-driven design of high pressure hydride superconductors using DFT and deep learning",
   "venue": "<i>Materials Futures</i> <b>3</b> (2), 025602 (2024).",
   "doi": "https://doi.org/10.1088/2752-5724/ad4a94",
-  "arxiv": "https://arxiv.org/abs/2312.12694"
+  "arxiv": "https://arxiv.org/abs/2312.12694",
+  "pdf": "https://knc6.github.io/knc6/papers/102-Data-driven-design-of-high-pressure-arXiv.pdf"
  },
  {
   "year": 2024,
@@ -1027,7 +1046,8 @@
   "title": "Efficient first principles based modeling via machine learning: from simple representations to high entropy materials",
   "venue": "<i>J. Mater. Chem. A</i> <b>12</b> (21), 12412-12422 (2024).",
   "doi": "https://doi.org/10.1039/d4ta00982g",
-  "arxiv": "https://arxiv.org/abs/2403.15579"
+  "arxiv": "https://arxiv.org/abs/2403.15579",
+  "pdf": "https://knc6.github.io/knc6/papers/101-Efficient-first-principles-based-modeling-arXiv.pdf"
  },
  {
   "year": 2024,
@@ -1044,7 +1064,8 @@
   "title": "Accelerating defect predictions in semiconductors using graph neural networks",
   "venue": "<i>APL Machine Learning</i> <b>2</b> (1) (2024).",
   "doi": "https://doi.org/10.1063/5.0176333",
-  "arxiv": "https://arxiv.org/abs/2309.06423"
+  "arxiv": "https://arxiv.org/abs/2309.06423",
+  "pdf": "https://knc6.github.io/knc6/papers/100-Accelerating-defect-predictions-in-semiconductors.pdf"
  },
  {
   "year": 2024,
@@ -1141,7 +1162,8 @@
   "title": "Recent progress in the JARVIS infrastructure for next-generation data-driven materials design",
   "venue": "<i>Applied Physics Reviews</i> <b>10</b> (4) (2023).",
   "doi": "https://doi.org/10.1063/5.0159299",
-  "arxiv": "https://arxiv.org/abs/2305.11842"
+  "arxiv": "https://arxiv.org/abs/2305.11842",
+  "pdf": "https://knc6.github.io/knc6/papers/93-Recent-progress-in-the-JARVIS-arXiv.pdf"
  },
  {
   "year": 2023,
@@ -1181,7 +1203,8 @@
   ],
   "title": "Approaches for uncertainty quantification of AI-predicted material properties: a comparison",
   "venue": "Submitted.",
-  "arxiv": "https://arxiv.org/abs/2310.13136"
+  "arxiv": "https://arxiv.org/abs/2310.13136",
+  "pdf": "https://knc6.github.io/knc6/papers/90-Approaches-for-uncertainty-quantification-of-arXiv.pdf"
  },
  {
   "year": 2023,
@@ -1243,7 +1266,8 @@
   "title": "14 examples of how LLMs can transform materials science and chemistry: a reflection on a large language model hackathon",
   "venue": "<i>Digital Discovery</i> <b>2</b> (5), 1233-1250 (2023).",
   "doi": "https://doi.org/10.1039/d3dd00113j",
-  "arxiv": "https://arxiv.org/abs/2306.06283"
+  "arxiv": "https://arxiv.org/abs/2306.06283",
+  "pdf": "https://knc6.github.io/knc6/papers/89-14-examples-of-how-LLMs-arXiv.pdf"
  },
  {
   "year": 2023,
@@ -1255,7 +1279,8 @@
   "title": "Inverse design of next-generation superconductors using data-driven deep generative models",
   "venue": "<i>J. Phys. Chem. Lett.</i> <b>14</b> (29), 6630-6638 (2023).",
   "doi": "https://doi.org/10.1021/acs.jpclett.3c01260",
-  "arxiv": "https://arxiv.org/abs/2304.08446"
+  "arxiv": "https://arxiv.org/abs/2304.08446",
+  "pdf": "https://knc6.github.io/knc6/papers/88-Inverse-design-of-next-generation-superconductors.pdf"
  },
  {
   "year": 2023,
@@ -1288,7 +1313,8 @@
   "title": "A critical examination of robustness and generalizability of machine learning prediction of materials properties",
   "venue": "<i>npj Computational Materials</i> <b>9</b> (1), 55 (2023).",
   "doi": "https://doi.org/10.1038/s41524-023-01012-9",
-  "arxiv": "https://arxiv.org/abs/2210.13597"
+  "arxiv": "https://arxiv.org/abs/2210.13597",
+  "pdf": "https://knc6.github.io/knc6/papers/86-A-critical-examination-of-robustness-arXiv.pdf"
  },
  {
   "year": 2023,
@@ -1299,7 +1325,8 @@
   "title": "Fast and accurate prediction of material properties with three-body tight-binding model for the periodic table",
   "venue": "<i>Physical Review Materials</i> <b>7</b> (4), 044603 (2023).",
   "doi": "https://doi.org/10.1103/physrevmaterials.7.044603",
-  "arxiv": "https://arxiv.org/abs/2112.11585"
+  "arxiv": "https://arxiv.org/abs/2112.11585",
+  "pdf": "https://knc6.github.io/knc6/papers/85-Fast-and-accurate-prediction-of-arXiv.pdf"
  },
  {
   "year": 2023,
@@ -1348,7 +1375,8 @@
   "title": "Rapid prediction of phonon structure and properties using the atomistic line graph neural network (ALIGNN)",
   "venue": "<i>Physical Review Materials</i> <b>7</b> (2), 023803 (2023).",
   "doi": "https://doi.org/10.1103/physrevmaterials.7.023803",
-  "arxiv": "https://arxiv.org/abs/2207.12510"
+  "arxiv": "https://arxiv.org/abs/2207.12510",
+  "pdf": "https://knc6.github.io/knc6/papers/82-Rapid-prediction-of-phonon-structure-arXiv.pdf"
  },
  {
   "year": 2023,
@@ -1362,7 +1390,8 @@
   "title": "High-throughput DFT-based discovery of next generation two-dimensional (2D) superconductors",
   "venue": "<i>Nano Letters</i> <b>23</b> (3), 969 (2023).",
   "doi": "https://doi.org/10.1021/acs.nanolett.2c04420",
-  "arxiv": "https://arxiv.org/abs/2211.05254"
+  "arxiv": "https://arxiv.org/abs/2211.05254",
+  "pdf": "https://knc6.github.io/knc6/papers/81-High-throughput-DFT-based-discovery-of-next-arXiv.pdf"
  },
  {
   "year": 2023,
@@ -1446,7 +1475,8 @@
   "title": "Reproducible sorbent materials foundry for carbon capture at scale",
   "venue": "<i>Cell Reports Physical Science</i> <b>3</b> (10) (2022).",
   "doi": "https://doi.org/10.1016/j.xcrp.2022.101063",
-  "arxiv": "https://arxiv.org/abs/2207.12467"
+  "arxiv": "https://arxiv.org/abs/2207.12467",
+  "pdf": "https://knc6.github.io/knc6/papers/76-Reproducible-sorbent-materials-foundry-for-arXiv.pdf"
  },
  {
   "year": 2022,
@@ -1513,7 +1543,8 @@
   "title": "Prediction of the electron density of states for crystalline compounds with Atomistic Line Graph Neural Networks (ALIGNN)",
   "venue": "<i>JOM</i> <b>74</b> (4), 1395-1405 (2022).",
   "doi": "https://doi.org/10.1007/s11837-022-05199-y",
-  "arxiv": "https://arxiv.org/abs/2201.08348"
+  "arxiv": "https://arxiv.org/abs/2201.08348",
+  "pdf": "https://knc6.github.io/knc6/papers/71-Prediction-of-the-electron-density-arXiv.pdf"
  },
  {
   "year": 2022,
@@ -1604,7 +1635,8 @@
   "title": "Uncertainty prediction for machine learning models of material properties",
   "venue": "<i>ACS Omega</i> <b>6</b> (48), 32431 (2021).",
   "doi": "https://doi.org/10.1021/acsomega.1c03752",
-  "arxiv": "https://arxiv.org/abs/2107.07997"
+  "arxiv": "https://arxiv.org/abs/2107.07997",
+  "pdf": "https://knc6.github.io/knc6/papers/64-Uncertainty-prediction-for-machine-learning-arXiv.pdf"
  },
  {
   "year": 2021,
@@ -1699,7 +1731,8 @@
   "title": "OPTIMADE, an API for exchanging materials data",
   "venue": "<i>Scientific Data</i> <b>8</b> (1), 217 (2021).",
   "doi": "https://doi.org/10.1038/s41597-021-00974-z",
-  "arxiv": "https://arxiv.org/abs/2103.02068"
+  "arxiv": "https://arxiv.org/abs/2103.02068",
+  "pdf": "https://knc6.github.io/knc6/papers/61-OPTIMADE-an-API-for-exchanging-arXiv.pdf"
  },
  {
   "year": 2021,
@@ -1711,7 +1744,8 @@
   "title": "Machine learning approaches for feature engineering of the crystal structure: Application to the prediction of the formation energy of cubic compounds",
   "venue": "<i>Physical Review Materials</i> <b>5</b> (6), 063802 (2021).",
   "doi": "https://doi.org/10.1103/physrevmaterials.5.063802",
-  "arxiv": "https://arxiv.org/abs/2105.11319"
+  "arxiv": "https://arxiv.org/abs/2105.11319",
+  "pdf": "https://knc6.github.io/knc6/papers/60-Machine-learning-approaches-for-feature-arXiv.pdf"
  },
  {
   "year": 2021,
@@ -1722,7 +1756,8 @@
   "title": "Database of Wannier tight-binding Hamiltonians using high-throughput density functional theory",
   "venue": "<i>Scientific Data</i> <b>8</b> (1), 106 (2021).",
   "doi": "https://doi.org/10.1038/s41597-021-00885-z",
-  "arxiv": "https://arxiv.org/abs/2007.01205"
+  "arxiv": "https://arxiv.org/abs/2007.01205",
+  "pdf": "https://knc6.github.io/knc6/papers/59-Database-of-Wannier-tight-binding-Hamiltonians-arX.pdf"
  },
  {
   "year": 2020,
@@ -2148,7 +2183,8 @@
   "title": "MPInterfaces: A Materials Project based Python tool for high-throughput computational screening of interfacial systems",
   "venue": "<i>Computational Materials Science</i> <b>122</b>, 183-190 (2016).",
   "doi": "https://doi.org/10.1016/j.commatsci.2016.05.020",
-  "arxiv": "https://arxiv.org/abs/1602.07784"
+  "arxiv": "https://arxiv.org/abs/1602.07784",
+  "pdf": "https://knc6.github.io/knc6/papers/32-MPInterfaces-arXiv.pdf"
  },
  {
   "year": 2016,
@@ -2204,7 +2240,8 @@
   ],
   "title": "Effective Mass in Bose-Einstein Condensation in the Bound State and Phonon Propagation in the Unbound States",
   "venue": "Submitted.",
-  "arxiv": "https://arxiv.org/abs/1612.09494"
+  "arxiv": "https://arxiv.org/abs/1612.09494",
+  "pdf": "https://knc6.github.io/knc6/papers/28-Effective-Mass-in-Bose-Einstein-Condensation-arXiv.pdf"
  },
  {
   "year": 2016,
@@ -2217,7 +2254,8 @@
   ],
   "title": "Non-Linear Modes in Lithium Niobate Ferroelectrics with niobium antisite defects",
   "venue": "Submitted.",
-  "arxiv": "https://arxiv.org/abs/1612.04860"
+  "arxiv": "https://arxiv.org/abs/1612.04860",
+  "pdf": "https://knc6.github.io/knc6/papers/27-Non-Linear-Modes-in-Lithium-Niobate-arXiv.pdf"
  },
  {
   "year": 2015,
