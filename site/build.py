@@ -123,7 +123,7 @@ def publications(pubs):
         parts.append('<div class="yearblock"><div class="yearlabel">%d <small>[%d]</small></div><ol reversed start="%d">' % (y, len(items), n))
         for p in items:
             links = []
-            for key, label in (("doi", "Journal"), ("arxiv", "arXiv"), ("chemrxiv", "ChemRxiv")):
+            for key, label in (("doi", "Journal"), ("arxiv", "arXiv"), ("chemrxiv", "ChemRxiv"), ("pdf", "PDF")):
                 if p.get(key):
                     links.append('<a class="tag" href="%s">%s</a>' % (html.escape(p[key]), label))
             parts.append(
@@ -204,6 +204,7 @@ def main():
     shutil.copy(ROOT / "style.css", OUT / "style.css")
     shutil.copy(ROOT / "print.css", OUT / "print.css")
     shutil.copytree(ROOT / "assets", OUT / "assets")
+    shutil.copytree(ROOT / "papers", OUT / "papers")
     (OUT / ".nojekyll").write_text("")
     print("Built %d pages into %s (%d publications)" % (len(NAV), OUT, len(pubs)))
 

@@ -12,7 +12,8 @@
   "title": "AGAPI-Agents: An Open-Access Agentic AI Platform for Accelerated Materials Design on AtomGPT.org",
   "venue": "<i>J. Phys. Chem. Lett.</i> <b>17</b> (26), 7221-7231 (2026).",
   "doi": "https://doi.org/10.1021/acs.jpclett.6c00837",
-  "arxiv": "https://arxiv.org/abs/2512.11935"
+  "arxiv": "https://arxiv.org/abs/2512.11935",
+  "pdf": "https://knc6.github.io/knc6/papers/158-AGAPI.pdf"
  },
  {
   "year": 2026,
@@ -24,7 +25,8 @@
   "title": "AtomBench: a benchmarking framework for generative crystal reconstruction models in conventional superconductors",
   "venue": "<i>Digital Discovery</i> <b>5</b> (9), 3916-3933 (2026).",
   "doi": "https://doi.org/10.1039/d5dd00468c",
-  "arxiv": "https://arxiv.org/abs/2510.16165"
+  "arxiv": "https://arxiv.org/abs/2510.16165",
+  "pdf": "https://knc6.github.io/knc6/papers/157-AtomBench.pdf"
  },
  {
   "year": 2026,
@@ -37,7 +39,8 @@
   ],
   "title": "Hybrid DiffractGPT-Rietveld Refinement Framework for Automated X-ray Diffraction Analysis",
   "venue": "Submitted.",
-  "arxiv": "https://arxiv.org/abs/2607.08890"
+  "arxiv": "https://arxiv.org/abs/2607.08890",
+  "pdf": "https://knc6.github.io/knc6/papers/156-AGAPI-XRD.pdf"
  },
  {
   "year": 2026,
@@ -51,7 +54,8 @@
   ],
   "title": "ALIGNN 2.0: A Unified Line-Graph Neural Network Framework for Materials Screening, Force Fields, Inverse Design, Spectroscopy, and Microscopy",
   "venue": "Submitted.",
-  "arxiv": "https://arxiv.org/abs/2609.19487"
+  "arxiv": "https://arxiv.org/abs/2609.19487",
+  "pdf": "https://knc6.github.io/knc6/papers/155-ALIGNN2.pdf"
  },
  {
   "year": 2026,
@@ -75,7 +79,8 @@
   ],
   "title": "SlaKoNet-VQD: A universal Slater-Koster tight-binding Hamiltonian for variational quantum band-structure calculations on near-term hardware",
   "venue": "Submitted.",
-  "arxiv": "https://arxiv.org/abs/2607.09761"
+  "arxiv": "https://arxiv.org/abs/2607.09761",
+  "pdf": "https://knc6.github.io/knc6/papers/153-Slakonet-VQD.pdf"
  },
  {
   "year": 2026,
@@ -87,7 +92,8 @@
   ],
   "title": "BatteryMat: a hierarchical machine-learning and DFT framework for average-voltage screening of lithium-ion cathode materials",
   "venue": "Submitted.",
-  "arxiv": "https://arxiv.org/abs/2607.06645"
+  "arxiv": "https://arxiv.org/abs/2607.06645",
+  "pdf": "https://knc6.github.io/knc6/papers/152-BatteryMat.pdf"
  },
  {
   "year": 2026,
@@ -100,7 +106,8 @@
   "title": "RamanGPT maps bidirectionally between crystal structures and Raman spectra of inorganic materials",
   "venue": "<i>Scientific Reports</i> (2026).",
   "doi": "https://doi.org/10.1038/s41598-026-79781-8",
-  "arxiv": "https://arxiv.org/abs/2606.03764"
+  "arxiv": "https://arxiv.org/abs/2606.03764",
+  "pdf": "https://knc6.github.io/knc6/papers/151-RamanGPT.pdf"
  },
  {
   "year": 2026,
@@ -404,7 +411,8 @@
   "title": "Accelerated prediction of dielectric functions in solar cell materials with graph neural networks",
   "venue": "<i>Scientific Reports</i> (2026).",
   "doi": "https://doi.org/10.1038/s41598-026-82190-6",
-  "arxiv": "https://arxiv.org/abs/2510.08738"
+  "arxiv": "https://arxiv.org/abs/2510.08738",
+  "pdf": "https://knc6.github.io/knc6/papers/133-ALIGNN-Dielectric.pdf"
  },
  {
   "year": 2026,
@@ -484,7 +492,8 @@
   ],
   "title": "Scaling a Universal Graph Neural Network Force Field to Billions of Atoms on Desk-Side GPUs",
   "venue": "arXiv:2611.20585 (2026).",
-  "arxiv": "https://arxiv.org/abs/2611.20585"
+  "arxiv": "https://arxiv.org/abs/2611.20585",
+  "pdf": "https://knc6.github.io/knc6/papers/130-ScalingBillion.pdf"
  },
  {
   "year": 2026,
@@ -561,7 +570,8 @@
   "title": "MicroscopyGPT: Generating Atomic-Structure Captions from Microscopy Images of 2D Materials with Vision-Language Transformers",
   "venue": "<i>J. Phys. Chem. Lett.</i> <b>16</b> (27), 7028 (2025).",
   "doi": "https://doi.org/10.1021/acs.jpclett.5c01257",
-  "chemrxiv": "https://doi.org/10.26434/chemrxiv-2025-gblz7"
+  "chemrxiv": "https://doi.org/10.26434/chemrxiv-2025-gblz7",
+  "pdf": "https://knc6.github.io/knc6/papers/124-MicroscopyGPT.pdf"
  },
  {
   "year": 2025,
@@ -571,7 +581,8 @@
   "title": "DiffractGPT: Atomic Structure Determination from X-ray Diffraction Patterns Using a Generative Pretrained Transformer",
   "venue": "<i>J. Phys. Chem. Lett.</i> <b>16</b> (8), 2110-2119 (2025).",
   "doi": "https://doi.org/10.1021/acs.jpclett.4c03137",
-  "chemrxiv": "https://doi.org/10.26434/chemrxiv-2024-ztp85-v2"
+  "chemrxiv": "https://doi.org/10.26434/chemrxiv-2024-ztp85-v2",
+  "pdf": "https://knc6.github.io/knc6/papers/123-DiffractGPT.pdf"
  },
  {
   "year": 2025,
@@ -647,7 +658,8 @@
   "title": "CHIPS-FF: Evaluating universal machine learning force fields for material properties",
   "venue": "<i>ACS Materials Letters</i> <b>7</b> (6), 2105-2114 (2025).",
   "doi": "https://doi.org/10.1021/acsmaterialslett.5c00093",
-  "arxiv": "https://arxiv.org/abs/2412.10516"
+  "arxiv": "https://arxiv.org/abs/2412.10516",
+  "pdf": "https://knc6.github.io/knc6/papers/117-CHIPS-FF.pdf"
  },
  {
   "year": 2025,
@@ -861,7 +873,8 @@
   "title": "JARVIS-Leaderboard: a large scale benchmark of materials design methods",
   "venue": "<i>npj Computational Materials</i> <b>10</b> (1), 93 (2024).",
   "doi": "https://doi.org/10.1038/s41524-024-01259-w",
-  "arxiv": "https://arxiv.org/abs/2306.11688"
+  "arxiv": "https://arxiv.org/abs/2306.11688",
+  "pdf": "https://knc6.github.io/knc6/papers/108-leaderboard.pdf"
  },
  {
   "year": 2024,
@@ -1052,7 +1065,8 @@
   ],
   "title": "Unified graph neural network force-field for the periodic table: solid state applications",
   "venue": "<i>Digital Discovery</i> <b>2</b> (2), 346-355 (2023).",
-  "doi": "https://doi.org/10.1039/d2dd00096b"
+  "doi": "https://doi.org/10.1039/d2dd00096b",
+  "pdf": "https://knc6.github.io/knc6/papers/98-alignn-ff.pdf"
  },
  {
   "year": 2023,
@@ -1086,7 +1100,8 @@
   ],
   "title": "Can a deep-learning model make fast predictions of vacancy formation in diverse materials?",
   "venue": "<i>AIP Advances</i> <b>13</b> (9) (2023).",
-  "doi": "https://doi.org/10.1063/5.0135382"
+  "doi": "https://doi.org/10.1063/5.0135382",
+  "pdf": "https://knc6.github.io/knc6/papers/95-Vacancy.pdf"
  },
  {
   "year": 2023,
@@ -1366,7 +1381,8 @@
   "title": "Recent advances and applications of deep learning methods in materials science",
   "venue": "<i>npj Computational Materials</i> <b>8</b> (1), 59 (2022).",
   "doi": "https://doi.org/10.1038/s41524-022-00734-6",
-  "arxiv": "https://arxiv.org/abs/2110.14820"
+  "arxiv": "https://arxiv.org/abs/2110.14820",
+  "pdf": "https://knc6.github.io/knc6/papers/79-DL-review.pdf"
  },
  {
   "year": 2022,
@@ -1377,7 +1393,8 @@
   "title": "Designing high-Tc superconductors with BCS-inspired screening, density functional theory, and deep-learning",
   "venue": "<i>npj Computational Materials</i> <b>8</b> (1), 244 (2022).",
   "doi": "https://doi.org/10.1038/s41524-022-00933-1",
-  "arxiv": "https://arxiv.org/abs/2205.00060"
+  "arxiv": "https://arxiv.org/abs/2205.00060",
+  "pdf": "https://knc6.github.io/knc6/papers/78-Tc-3D.pdf"
  },
  {
   "year": 2022,
@@ -1502,7 +1519,8 @@
   "title": "Atomistic line graph neural network for improved materials property predictions",
   "venue": "<i>npj Computational Materials</i> <b>7</b> (1), 185 (2021).",
   "doi": "https://doi.org/10.1038/s41524-021-00650-1",
-  "arxiv": "https://arxiv.org/abs/2106.01829"
+  "arxiv": "https://arxiv.org/abs/2106.01829",
+  "pdf": "https://knc6.github.io/knc6/papers/69-ALIGNN.pdf"
  },
  {
   "year": 2021,
@@ -1552,7 +1570,8 @@
   ],
   "title": "Computational scanning tunneling microscope image database",
   "venue": "<i>Scientific Data</i> <b>8</b> (1), 57 (2021).",
-  "doi": "https://doi.org/10.1038/s41597-021-00824-y"
+  "doi": "https://doi.org/10.1038/s41597-021-00824-y",
+  "pdf": "https://knc6.github.io/knc6/papers/65-stm.pdf"
  },
  {
   "year": 2021,
@@ -1717,7 +1736,8 @@
   "title": "The joint automated repository for various integrated simulations (JARVIS) for data-driven materials design",
   "venue": "<i>npj Computational Materials</i> <b>6</b> (1), 173 (2020).",
   "doi": "https://doi.org/10.1038/s41524-020-00440-1",
-  "arxiv": "https://arxiv.org/abs/2007.01831"
+  "arxiv": "https://arxiv.org/abs/2007.01831",
+  "pdf": "https://knc6.github.io/knc6/papers/58-JARVIS1.pdf"
  },
  {
   "year": 2020,
@@ -1742,7 +1762,8 @@
   "title": "Density functional theory-based electric field gradient database",
   "venue": "<i>Scientific Data</i> <b>7</b> (1), 362 (2020).",
   "doi": "https://doi.org/10.1038/s41597-020-00707-8",
-  "arxiv": "https://arxiv.org/abs/2005.09255"
+  "arxiv": "https://arxiv.org/abs/2005.09255",
+  "pdf": "https://knc6.github.io/knc6/papers/56-EFG.pdf"
  },
  {
   "year": 2020,
@@ -1757,7 +1778,8 @@
   "title": "High-throughput density functional perturbation theory and machine learning predictions of infrared, piezoelectric, and dielectric responses",
   "venue": "<i>npj Computational Materials</i> <b>6</b> (1), 64 (2020).",
   "doi": "https://doi.org/10.1038/s41524-020-0337-2",
-  "arxiv": "https://arxiv.org/abs/1910.01183"
+  "arxiv": "https://arxiv.org/abs/1910.01183",
+  "pdf": "https://knc6.github.io/knc6/papers/55-DFPT.pdf"
  },
  {
   "year": 2020,
@@ -1771,7 +1793,8 @@
   "title": "Computational search for magnetic and non-magnetic 2D topological materials using unified spin-orbit spillage screening",
   "venue": "<i>npj Computational Materials</i> <b>6</b> (1), 49 (2020).",
   "doi": "https://doi.org/10.1038/s41524-020-0319-4",
-  "arxiv": "https://arxiv.org/abs/2001.11389"
+  "arxiv": "https://arxiv.org/abs/2001.11389",
+  "pdf": "https://knc6.github.io/knc6/papers/54-Spill2D.pdf"
  },
  {
   "year": 2019,
@@ -1798,7 +1821,8 @@
   "title": "High-throughput discovery of topologically non-trivial materials using spin-orbit spillage",
   "venue": "<i>Scientific Reports</i> <b>9</b> (1), 8534 (2019).",
   "doi": "https://doi.org/10.1038/s41598-019-45028-y",
-  "arxiv": "https://arxiv.org/abs/1810.10640"
+  "arxiv": "https://arxiv.org/abs/1810.10640",
+  "pdf": "https://knc6.github.io/knc6/papers/52-Spill3D.pdf"
  },
  {
   "year": 2019,
@@ -1946,7 +1970,8 @@
   "title": "Computational screening of high-performance optoelectronic materials using OptB88vdW and TB-mBJ formalisms",
   "venue": "<i>Scientific Data</i> <b>5</b> (1), 180082 (2018).",
   "doi": "https://doi.org/10.1038/sdata.2018.82",
-  "arxiv": "https://arxiv.org/abs/1804.01032"
+  "arxiv": "https://arxiv.org/abs/1804.01032",
+  "pdf": "https://knc6.github.io/knc6/papers/42-MBJ.pdf"
  },
  {
   "year": 2018,
@@ -1998,7 +2023,8 @@
   ],
   "title": "High-throughput identification and characterization of two-dimensional materials using density functional theory",
   "venue": "<i>Scientific Reports</i> <b>7</b> (1), 5179 (2017).",
-  "doi": "https://doi.org/10.1038/s41598-017-05402-0"
+  "doi": "https://doi.org/10.1038/s41598-017-05402-0",
+  "pdf": "https://knc6.github.io/knc6/papers/38-2D.pdf"
  },
  {
   "year": 2017,
@@ -2012,7 +2038,8 @@
   ],
   "title": "Evaluation and comparison of classical interatomic potentials through a user-friendly interactive web-interface",
   "venue": "<i>Scientific Data</i> <b>4</b> (1), 160125 (2017).",
-  "doi": "https://doi.org/10.1038/sdata.2016.125"
+  "doi": "https://doi.org/10.1038/sdata.2016.125",
+  "pdf": "https://knc6.github.io/knc6/papers/37-FF.pdf"
  },
  {
   "year": 2017,
