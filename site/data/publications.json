@@ -138,7 +138,8 @@
   ],
   "title": "When code does not run: reproducibility challenges in materials machine learning benchmarks",
   "venue": "<i>AI Agent</i> <b>2</b> (3) (2026).",
-  "doi": "https://doi.org/10.20517/aiagent.2026.31"
+  "doi": "https://doi.org/10.20517/aiagent.2026.31",
+  "pdf": "https://knc6.github.io/knc6/papers/149-aiagent2031-down.pdf"
  },
  {
   "year": 2026,
@@ -169,7 +170,8 @@
   ],
   "title": "Accelerated materials discovery through random-library exploration by automated scanning transmission electron microscopy",
   "venue": "<i>Digital Discovery</i> <b>5</b> (10), 4366-4380 (2026).",
-  "doi": "https://doi.org/10.1039/d6dd00186f"
+  "doi": "https://doi.org/10.1039/d6dd00186f",
+  "pdf": "https://knc6.github.io/knc6/papers/147-Accelerated-materials-discovery-through-random-lib.pdf"
  },
  {
   "year": 2026,
@@ -285,7 +287,8 @@
   ],
   "title": "Overcoming Roadblocks for Implementing AI/ML Methods for Materials Advancement",
   "venue": "<i>Annual Review of Materials Research</i> <b>56</b> (2026).",
-  "doi": "https://doi.org/10.1146/annurev-matsci-072924-102951"
+  "doi": "https://doi.org/10.1146/annurev-matsci-072924-102951",
+  "pdf": "https://knc6.github.io/knc6/papers/142-Overcoming-Roadblocks-for-Implementing-AIML.pdf"
  },
  {
   "year": 2026,
@@ -328,7 +331,8 @@
   ],
   "title": "System-conditioned reparameterization of the SCAN functional for accurate bandgaps: from analytical constraints to machine learning",
   "venue": "<i>npj Computational Materials</i> <b>12</b> (1), 162 (2026).",
-  "doi": "https://doi.org/10.1038/s41524-026-02009-w"
+  "doi": "https://doi.org/10.1038/s41524-026-02009-w",
+  "pdf": "https://knc6.github.io/knc6/papers/139-System-conditioned-reparameterization-of-the-SCAN.pdf"
  },
  {
   "year": 2026,
@@ -368,7 +372,8 @@
   ],
   "title": "Evaluating large language models for inverse semiconductor design",
   "venue": "<i>Digital Discovery</i> <b>5</b> (2), 780-792 (2026).",
-  "doi": "https://doi.org/10.1039/d5dd00544b"
+  "doi": "https://doi.org/10.1039/d5dd00544b",
+  "pdf": "https://knc6.github.io/knc6/papers/136-Evaluating-large-language-models-for.pdf"
  },
  {
   "year": 2026,
@@ -790,7 +795,8 @@
   ],
   "title": "Hybrid-LLM-GNN: integrating large language models and graph neural networks for enhanced materials property prediction",
   "venue": "<i>Digital Discovery</i> <b>4</b> (2), 376-383 (2025).",
-  "doi": "https://doi.org/10.1039/d4dd00199k"
+  "doi": "https://doi.org/10.1039/d4dd00199k",
+  "pdf": "https://knc6.github.io/knc6/papers/112-Hybrid-LLM-GNN.pdf"
  },
  {
   "year": 2025,
@@ -913,7 +919,8 @@
   ],
   "title": "Setting standards for data driven materials science",
   "venue": "<i>npj Computational Materials</i> <b>10</b> (1), 231 (2024).",
-  "doi": "https://doi.org/10.1038/s41524-024-01411-6"
+  "doi": "https://doi.org/10.1038/s41524-024-01411-6",
+  "pdf": "https://knc6.github.io/knc6/papers/105-Setting-standards-for-data-dri.pdf"
  },
  {
   "year": 2024,
@@ -993,7 +1000,8 @@
   ],
   "title": "A reproducibility study of atomistic line graph neural networks for materials property prediction",
   "venue": "<i>Digital Discovery</i> <b>3</b> (6), 1123-1129 (2024).",
-  "doi": "https://doi.org/10.1039/d4dd00064a"
+  "doi": "https://doi.org/10.1039/d4dd00064a",
+  "pdf": "https://knc6.github.io/knc6/papers/103-A-reproducibility-study-of-atomistic.pdf"
  },
  {
   "year": 2024,
@@ -1051,7 +1059,8 @@
   ],
   "title": "Structure-aware graph neural network based deep transfer learning framework for enhanced predictive analytics on diverse materials datasets",
   "venue": "<i>npj Computational Materials</i> <b>10</b> (1), 1 (2024).",
-  "doi": "https://doi.org/10.1038/s41524-023-01185-3"
+  "doi": "https://doi.org/10.1038/s41524-023-01185-3",
+  "pdf": "https://knc6.github.io/knc6/papers/99-Structure-aware-graph-neural-network-based.pdf"
  },
  {
   "year": 2023,
@@ -1158,7 +1167,8 @@
   ],
   "title": "Exploiting redundancy in large materials datasets for efficient machine learning with less data",
   "venue": "<i>Nature Communications</i> <b>14</b> (1), 7283 (2023).",
-  "doi": "https://doi.org/10.1038/s41467-023-42992-y"
+  "doi": "https://doi.org/10.1038/s41467-023-42992-y",
+  "pdf": "https://knc6.github.io/knc6/papers/91-Exploiting-redundancy-in-large-materials.pdf"
  },
  {
   "year": 2023,
@@ -1261,7 +1271,8 @@
   ],
   "title": "An AI-driven microstructure optimization framework for elastic properties of titanium beyond cubic crystal systems",
   "venue": "<i>npj Computational Materials</i> <b>9</b> (1), 111 (2023).",
-  "doi": "https://doi.org/10.1038/s41524-023-01067-8"
+  "doi": "https://doi.org/10.1038/s41524-023-01067-8",
+  "pdf": "https://knc6.github.io/knc6/papers/87-An-AI-driven-microstructure-optimization-framework.pdf"
  },
  {
   "year": 2023,
@@ -1322,7 +1333,8 @@
   ],
   "title": "Million-scale data integrated deep neural network for phonon properties of heuslers spanning the periodic table",
   "venue": "<i>npj Computational Materials</i> <b>9</b> (1), 20 (2023).",
-  "doi": "https://doi.org/10.1038/s41524-023-00974-0"
+  "doi": "https://doi.org/10.1038/s41524-023-00974-0",
+  "pdf": "https://knc6.github.io/knc6/papers/83-Million-scale-data-integrated-deep-neural.pdf"
  },
  {
   "year": 2023,
@@ -1457,7 +1469,8 @@
   ],
   "title": "Efficiently searching extreme mechanical properties via boundless objective-free exploration and minimal first-principles calculations",
   "venue": "<i>npj Computational Materials</i> <b>8</b> (1), 143 (2022).",
-  "doi": "https://doi.org/10.1038/s41524-022-00836-1"
+  "doi": "https://doi.org/10.1038/s41524-022-00836-1",
+  "pdf": "https://knc6.github.io/knc6/papers/74-Efficiently-searching-extreme-mechanical-propertie.pdf"
  },
  {
   "year": 2022,
@@ -1468,7 +1481,8 @@
   ],
   "title": "Machine learning predicted magnetic entropy change using chemical descriptors across a large compositional landscape",
   "venue": "<i>Computational Materials Science</i> <b>209</b>, 111414 (2022).",
-  "doi": "https://doi.org/10.1016/j.commatsci.2022.111414"
+  "doi": "https://doi.org/10.1016/j.commatsci.2022.111414",
+  "pdf": "https://knc6.github.io/knc6/papers/73-Machine-learning-predicted-magnetic-entropy.pdf"
  },
  {
   "year": 2022,
@@ -1508,7 +1522,8 @@
   ],
   "title": "Large scale dataset of real space electronic charge density of cubic inorganic materials from density functional theory (DFT) calculations",
   "venue": "<i>Scientific Data</i> <b>9</b> (1), 59 (2022).",
-  "doi": "https://doi.org/10.1038/s41597-022-01158-z"
+  "doi": "https://doi.org/10.1038/s41597-022-01158-z",
+  "pdf": "https://knc6.github.io/knc6/papers/70-Large-scale-dataset-of-real.pdf"
  },
  {
   "year": 2021,
@@ -1598,7 +1613,8 @@
   ],
   "title": "Cross-property deep transfer learning framework for enhanced predictive analytics on small materials data",
   "venue": "<i>Nature Communications</i> <b>12</b> (1), 6595 (2021).",
-  "doi": "https://doi.org/10.1038/s41467-021-26921-5"
+  "doi": "https://doi.org/10.1038/s41467-021-26921-5",
+  "pdf": "https://knc6.github.io/knc6/papers/63-Cross-property-deep-transfer-learning-framework.pdf"
  },
  {
   "year": 2021,
@@ -1611,7 +1627,8 @@
   ],
   "title": "Artificial intelligence for search and discovery of quantum materials",
   "venue": "<i>Communications Materials</i> <b>2</b> (1), 105 (2021).",
-  "doi": "https://doi.org/10.1038/s43246-021-00209-z"
+  "doi": "https://doi.org/10.1038/s43246-021-00209-z",
+  "pdf": "https://knc6.github.io/knc6/papers/62-Artificial-intelligence-for-search-and.pdf"
  },
  {
   "year": 2021,
@@ -1848,7 +1865,8 @@
   ],
   "title": "Enhancing materials property prediction by leveraging computational and experimental data using deep transfer learning",
   "venue": "<i>Nature Communications</i> <b>10</b> (1), 5316 (2019).",
-  "doi": "https://doi.org/10.1038/s41467-019-13297-w"
+  "doi": "https://doi.org/10.1038/s41467-019-13297-w",
+  "pdf": "https://knc6.github.io/knc6/papers/50-Enhancing-materials-property-prediction-by.pdf"
  },
  {
   "year": 2019,
@@ -1899,7 +1917,8 @@
   ],
   "title": "An inter-laboratory study of Zn-Sn-Ti-O thin films using high-throughput experimental methods",
   "venue": "<i>ACS Combinatorial Science</i> <b>21</b> (5), 350-361 (2019).",
-  "doi": "https://doi.org/10.1021/acscombsci.8b00158"
+  "doi": "https://doi.org/10.1021/acscombsci.8b00158",
+  "pdf": "https://knc6.github.io/knc6/papers/47-An-inter-laboratory-study-of-Zn-Sn-Ti-O.pdf"
  },
  {
   "year": 2019,
@@ -2288,7 +2307,8 @@
   ],
   "title": "Bound to unbound state route and propagation of dark solitons showing acoustical memory",
   "venue": "<i>AIP Advances</i> <b>4</b> (8) (2014).",
-  "doi": "https://doi.org/10.1063/1.4891466"
+  "doi": "https://doi.org/10.1063/1.4891466",
+  "pdf": "https://knc6.github.io/knc6/papers/20-Bound-to-unbound-state-route.pdf"
  },
  {
   "year": 2014,
@@ -2344,7 +2364,8 @@
   ],
   "title": "Quantum breathers in lithium tantalate ferroelectrics",
   "venue": "<i>Applied Nanoscience</i> <b>3</b> (4), 343-355 (2013).",
-  "doi": "https://doi.org/10.1007/s13204-012-0132-6"
+  "doi": "https://doi.org/10.1007/s13204-012-0132-6",
+  "pdf": "https://knc6.github.io/knc6/papers/16-Quantum-breathers-in-lithium-tantalate.pdf"
  },
  {
   "year": 2013,
